@@ -1,0 +1,3026 @@
+[
+  {
+    "id": "q001",
+    "category": "Animals & Nature",
+    "type": "truefalse",
+    "question": "Wombat poo is cube-shaped.",
+    "answer": true,
+    "fact": "Wombats produce cube-shaped droppings, shaped by the varying stretchiness of their intestine walls.",
+    "source": "Wombat"
+  },
+  {
+    "id": "q002",
+    "category": "Animals & Nature",
+    "type": "number",
+    "question": "How many hearts does an octopus have?",
+    "answer": 3,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "An octopus has three hearts: two pump blood through the gills, one pumps it round the body.",
+    "source": "Octopus"
+  },
+  {
+    "id": "q003",
+    "category": "Animals & Nature",
+    "type": "choice",
+    "question": "What colour is octopus blood?",
+    "answer": "Blue",
+    "options": [
+      "Blue",
+      "Red",
+      "Green",
+      "Clear"
+    ],
+    "fact": "Octopus blood is blue because it carries oxygen with copper-based haemocyanin instead of iron-based haemoglobin.",
+    "source": "Octopus"
+  },
+  {
+    "id": "q004",
+    "category": "Animals & Nature",
+    "type": "choice",
+    "question": "Why are flamingos pink?",
+    "answer": "Pigments in the food they eat",
+    "options": [
+      "Pigments in the food they eat",
+      "They are born pink",
+      "Sunburn",
+      "Blood near the skin"
+    ],
+    "fact": "Flamingos get their pink colour from carotenoid pigments in the algae and shrimp they eat; chicks hatch grey.",
+    "source": "Flamingo"
+  },
+  {
+    "id": "q005",
+    "category": "Animals & Nature",
+    "type": "truefalse",
+    "question": "In seahorses, it is the male that carries the eggs until they hatch.",
+    "answer": true,
+    "fact": "Female seahorses lay their eggs in the male's brood pouch, and the male gives birth.",
+    "source": "Seahorse"
+  },
+  {
+    "id": "q006",
+    "category": "Animals & Nature",
+    "type": "number",
+    "question": "How many compartments does a cow's stomach have?",
+    "answer": 4,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "A cow's stomach has four compartments: rumen, reticulum, omasum and abomasum.",
+    "source": "Ruminant"
+  },
+  {
+    "id": "q007",
+    "category": "Animals & Nature",
+    "type": "choice",
+    "question": "What is the smallest bird in the world?",
+    "answer": "Bee hummingbird",
+    "options": [
+      "Bee hummingbird",
+      "Goldcrest",
+      "Wren",
+      "Ruby-throated hummingbird"
+    ],
+    "fact": "The bee hummingbird of Cuba is the smallest bird, about 5-6 cm long.",
+    "source": "Bee hummingbird"
+  },
+  {
+    "id": "q008",
+    "category": "Animals & Nature",
+    "type": "truefalse",
+    "question": "An ostrich's eye is bigger than its brain.",
+    "answer": true,
+    "fact": "An ostrich's eye, about 5 cm across, is larger than its brain.",
+    "source": "Common ostrich"
+  },
+  {
+    "id": "q009",
+    "category": "Animals & Nature",
+    "type": "number",
+    "question": "How many bones are in a giraffe's neck?",
+    "answer": 7,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "A giraffe has seven neck vertebrae, the same number as a human; each one is just much longer.",
+    "source": "Giraffe"
+  },
+  {
+    "id": "q010",
+    "category": "Animals & Nature",
+    "type": "truefalse",
+    "question": "Sharks have no bones.",
+    "answer": true,
+    "fact": "A shark's skeleton is made of cartilage, not bone.",
+    "source": "Shark"
+  },
+  {
+    "id": "q011",
+    "category": "Animals & Nature",
+    "type": "choice",
+    "question": "Which is the only mammal capable of true powered flight?",
+    "answer": "Bat",
+    "options": [
+      "Bat",
+      "Flying squirrel",
+      "Sugar glider",
+      "Colugo"
+    ],
+    "fact": "Bats are the only mammals that truly fly; flying squirrels, sugar gliders and colugos only glide.",
+    "source": "Bat"
+  },
+  {
+    "id": "q012",
+    "category": "Animals & Nature",
+    "type": "choice",
+    "question": "Which of these mammals lays eggs?",
+    "answer": "Platypus",
+    "options": [
+      "Platypus",
+      "Wombat",
+      "Koala",
+      "Kangaroo"
+    ],
+    "fact": "The platypus is one of only a handful of egg-laying mammals (monotremes), along with the echidnas.",
+    "source": "Platypus"
+  },
+  {
+    "id": "q013",
+    "category": "Animals & Nature",
+    "type": "choice",
+    "question": "What colour is a polar bear's skin?",
+    "answer": "Black",
+    "options": [
+      "Black",
+      "White",
+      "Pink",
+      "Grey"
+    ],
+    "fact": "Under its fur a polar bear's skin is black.",
+    "source": "Polar bear"
+  },
+  {
+    "id": "q014",
+    "category": "Animals & Nature",
+    "type": "number",
+    "question": "How many eyes does a honeybee have?",
+    "answer": 5,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "A honeybee has five eyes: two large compound eyes and three small simple eyes (ocelli) on top of its head.",
+    "source": "Western honey bee"
+  },
+  {
+    "id": "q015",
+    "category": "Animals & Nature",
+    "type": "truefalse",
+    "question": "A starfish has no brain.",
+    "answer": true,
+    "fact": "Starfish have no centralised brain; a nerve ring and radial nerves coordinate their movement.",
+    "source": "Starfish"
+  },
+  {
+    "id": "q016",
+    "category": "Animals & Nature",
+    "type": "choice",
+    "question": "Where is the oldest known individual tree, a Great Basin bristlecone pine called Methuselah?",
+    "answer": "California",
+    "options": [
+      "California",
+      "Norway",
+      "Japan",
+      "Chile"
+    ],
+    "fact": "Methuselah, a Great Basin bristlecone pine in California's White Mountains, is over 4,800 years old.",
+    "source": "Methuselah (tree)"
+  },
+  {
+    "id": "q017",
+    "category": "Animals & Nature",
+    "type": "choice",
+    "question": "What kind of tree is Hyperion, the tallest known living tree?",
+    "answer": "Coast redwood",
+    "options": [
+      "Coast redwood",
+      "Giant sequoia",
+      "Douglas fir",
+      "Mountain ash"
+    ],
+    "fact": "Hyperion, a coast redwood in California, is about 116 metres tall.",
+    "source": "Hyperion (tree)"
+  },
+  {
+    "id": "q018",
+    "category": "Animals & Nature",
+    "type": "truefalse",
+    "question": "Bamboo is a type of grass.",
+    "answer": true,
+    "fact": "Bamboos are giant grasses in the grass family, Poaceae.",
+    "source": "Bamboo"
+  },
+  {
+    "id": "q019",
+    "category": "Animals & Nature",
+    "type": "truefalse",
+    "question": "A banana plant is a tree.",
+    "answer": false,
+    "fact": "The banana plant is not a tree but the world's largest herbaceous flowering plant; its 'trunk' is tightly packed leaf stalks.",
+    "source": "Banana"
+  },
+  {
+    "id": "q020",
+    "category": "Animals & Nature",
+    "type": "choice",
+    "question": "Which is the fastest animal on Earth, reaching over 300 km/h in a dive?",
+    "answer": "Peregrine falcon",
+    "options": [
+      "Peregrine falcon",
+      "Cheetah",
+      "Golden eagle",
+      "Sailfish"
+    ],
+    "fact": "The peregrine falcon reaches over 300 km/h when diving on prey; the cheetah is only the fastest land animal.",
+    "source": "Peregrine falcon"
+  },
+  {
+    "id": "q021",
+    "category": "Animals & Nature",
+    "type": "number",
+    "question": "Roughly how many months does an African elephant's pregnancy last?",
+    "answer": 22,
+    "tolerance": 1,
+    "unit": "months",
+    "fact": "African elephants are pregnant for about 22 months, the longest of any land mammal.",
+    "source": "African elephant"
+  },
+  {
+    "id": "q022",
+    "category": "Animals & Nature",
+    "type": "choice",
+    "question": "Which country are wild axolotls native to?",
+    "answer": "Mexico",
+    "options": [
+      "Mexico",
+      "Brazil",
+      "Japan",
+      "Australia"
+    ],
+    "fact": "Wild axolotls live only in the lake and canal system of Xochimilco, near Mexico City.",
+    "source": "Axolotl"
+  },
+  {
+    "id": "q023",
+    "category": "Animals & Nature",
+    "type": "truefalse",
+    "question": "Tardigrades (water bears) have survived exposure to open space.",
+    "answer": true,
+    "fact": "In 2007 tardigrades were exposed to the vacuum and radiation of space on the FOTON-M3 mission, and some survived.",
+    "source": "Tardigrade"
+  },
+  {
+    "id": "q024",
+    "category": "Animals & Nature",
+    "type": "truefalse",
+    "question": "All clownfish hatch as males.",
+    "answer": true,
+    "fact": "Clownfish are all born male; the dominant fish in a group can turn female.",
+    "source": "Amphiprioninae"
+  },
+  {
+    "id": "q025",
+    "category": "Animals & Nature",
+    "type": "truefalse",
+    "question": "Dolphins can sleep with one half of their brain at a time.",
+    "answer": true,
+    "fact": "Dolphins rest one brain hemisphere at a time, so they can keep surfacing to breathe.",
+    "source": "Unihemispheric slow-wave sleep"
+  },
+  {
+    "id": "q026",
+    "category": "Animals & Nature",
+    "type": "choice",
+    "question": "Which animal is the longest-lived vertebrate known?",
+    "answer": "Greenland shark",
+    "options": [
+      "Greenland shark",
+      "Giant tortoise",
+      "Bowhead whale",
+      "Koi carp"
+    ],
+    "fact": "Greenland sharks are estimated to live at least 272 years; the oldest one studied was estimated at around 390 years old.",
+    "source": "Greenland shark"
+  },
+  {
+    "id": "q027",
+    "category": "Animals & Nature",
+    "type": "truefalse",
+    "question": "Cats cannot taste sweetness.",
+    "answer": true,
+    "fact": "Cats lack a working sweet taste receptor because of a broken gene (Tas1r2).",
+    "source": "Cat"
+  },
+  {
+    "id": "q028",
+    "category": "Animals & Nature",
+    "type": "choice",
+    "question": "Which dog breed is known for not barking, making a yodel-like sound instead?",
+    "answer": "Basenji",
+    "options": [
+      "Basenji",
+      "Beagle",
+      "Husky",
+      "Chihuahua"
+    ],
+    "fact": "The Basenji doesn't bark in the usual way; it makes a yodel-like sound called a 'baroo'.",
+    "source": "Basenji"
+  },
+  {
+    "id": "q029",
+    "category": "Animals & Nature",
+    "type": "choice",
+    "question": "Venus flytraps grow wild in only one country. Which?",
+    "answer": "United States",
+    "options": [
+      "United States",
+      "Brazil",
+      "Indonesia",
+      "South Africa"
+    ],
+    "fact": "Wild Venus flytraps grow only in the coastal bogs of North and South Carolina.",
+    "source": "Venus flytrap"
+  },
+  {
+    "id": "q030",
+    "category": "Animals & Nature",
+    "type": "truefalse",
+    "question": "Koalas have fingerprints that are hard to tell apart from human ones.",
+    "answer": true,
+    "fact": "Koala fingerprints are so similar to human fingerprints that they are hard to tell apart, even under a microscope.",
+    "source": "Koala"
+  },
+  {
+    "id": "q031",
+    "category": "Science & Space",
+    "type": "truefalse",
+    "question": "A day on Venus is longer than its year.",
+    "answer": true,
+    "fact": "Venus takes 243 Earth days to spin once, but only 225 Earth days to orbit the Sun.",
+    "source": "Venus"
+  },
+  {
+    "id": "q032",
+    "category": "Science & Space",
+    "type": "choice",
+    "question": "Which is the hottest planet in the Solar System?",
+    "answer": "Venus",
+    "options": [
+      "Venus",
+      "Mercury",
+      "Mars",
+      "Jupiter"
+    ],
+    "fact": "Venus is the hottest planet, at about 465 °C, because its thick CO2 atmosphere traps heat; Mercury is closer to the Sun but cooler.",
+    "source": "Venus"
+  },
+  {
+    "id": "q033",
+    "category": "Science & Space",
+    "type": "number",
+    "question": "How many planets are there in the Solar System?",
+    "answer": 8,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "There are eight planets; Pluto was reclassified as a dwarf planet in 2006.",
+    "source": "Solar System"
+  },
+  {
+    "id": "q034",
+    "category": "Science & Space",
+    "type": "number",
+    "question": "Roughly how many minutes does sunlight take to reach Earth?",
+    "answer": 8,
+    "tolerance": 1,
+    "unit": "minutes",
+    "fact": "Sunlight takes about 8 minutes 20 seconds to reach Earth.",
+    "source": "Sunlight"
+  },
+  {
+    "id": "q035",
+    "category": "Science & Space",
+    "type": "choice",
+    "question": "How fast is the Moon moving away from Earth?",
+    "answer": "About 4 cm a year",
+    "options": [
+      "About 4 cm a year",
+      "About 4 mm a year",
+      "About 4 m a year",
+      "It isn't, it's getting closer"
+    ],
+    "fact": "Laser measurements show the Moon moving about 3.8 cm further from Earth each year.",
+    "source": "Lunar Laser Ranging experiments"
+  },
+  {
+    "id": "q036",
+    "category": "Science & Space",
+    "type": "number",
+    "question": "How many people have walked on the Moon?",
+    "answer": 12,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "Twelve astronauts walked on the Moon, all on Apollo missions between 1969 and 1972.",
+    "source": "List of Apollo astronauts"
+  },
+  {
+    "id": "q037",
+    "category": "Science & Space",
+    "type": "truefalse",
+    "question": "Saturn's average density is lower than that of water.",
+    "answer": true,
+    "fact": "Saturn's average density is about 0.69 g/cm³, less than water's 1 g/cm³.",
+    "source": "Saturn"
+  },
+  {
+    "id": "q038",
+    "category": "Science & Space",
+    "type": "choice",
+    "question": "Which planet has the most known moons (as of 2025)?",
+    "answer": "Saturn",
+    "options": [
+      "Saturn",
+      "Jupiter",
+      "Uranus",
+      "Neptune"
+    ],
+    "fact": "Saturn has the most confirmed moons: 274 as of 2025, far more than Jupiter.",
+    "source": "Moons of Saturn"
+  },
+  {
+    "id": "q039",
+    "category": "Science & Space",
+    "type": "choice",
+    "question": "Olympus Mons, the tallest volcano in the Solar System, is on which planet?",
+    "answer": "Mars",
+    "options": [
+      "Mars",
+      "Venus",
+      "Earth",
+      "Mercury"
+    ],
+    "fact": "Olympus Mons on Mars rises about 22 km, roughly two and a half times the height of Everest.",
+    "source": "Olympus Mons"
+  },
+  {
+    "id": "q040",
+    "category": "Science & Space",
+    "type": "choice",
+    "question": "Which element has the chemical symbol W?",
+    "answer": "Tungsten",
+    "options": [
+      "Tungsten",
+      "Tin",
+      "Titanium",
+      "Zinc"
+    ],
+    "fact": "W stands for tungsten, from its other name, wolfram.",
+    "source": "Tungsten"
+  },
+  {
+    "id": "q041",
+    "category": "Science & Space",
+    "type": "choice",
+    "question": "Which element has the chemical symbol Au?",
+    "answer": "Gold",
+    "options": [
+      "Gold",
+      "Silver",
+      "Argon",
+      "Aluminium"
+    ],
+    "fact": "Au comes from the Latin for gold, aurum.",
+    "source": "Gold"
+  },
+  {
+    "id": "q042",
+    "category": "Science & Space",
+    "type": "choice",
+    "question": "Roughly how fast does light travel?",
+    "answer": "300,000 km per second",
+    "options": [
+      "300,000 km per second",
+      "300,000 km per hour",
+      "30,000 km per second",
+      "3 million km per second"
+    ],
+    "fact": "Light travels at 299,792 km per second in a vacuum.",
+    "source": "Speed of light"
+  },
+  {
+    "id": "q043",
+    "category": "Science & Space",
+    "type": "number",
+    "question": "What is absolute zero in degrees Celsius, to the nearest whole degree?",
+    "answer": -273,
+    "tolerance": 1,
+    "unit": "°C",
+    "fact": "Absolute zero is -273.15 °C, the lowest possible temperature.",
+    "source": "Absolute zero"
+  },
+  {
+    "id": "q044",
+    "category": "Science & Space",
+    "type": "truefalse",
+    "question": "Water boils at a lower temperature at the top of a mountain.",
+    "answer": true,
+    "fact": "Lower air pressure at altitude lowers the boiling point: on the summit of Everest water boils at about 70 °C.",
+    "source": "Boiling point"
+  },
+  {
+    "id": "q045",
+    "category": "Science & Space",
+    "type": "truefalse",
+    "question": "Diamond and graphite are made of the same element.",
+    "answer": true,
+    "fact": "Both diamond and graphite are pure carbon; only the way the atoms are arranged differs.",
+    "source": "Allotropes of carbon"
+  },
+  {
+    "id": "q046",
+    "category": "Science & Space",
+    "type": "choice",
+    "question": "Which gas makes up most of Earth's atmosphere?",
+    "answer": "Nitrogen",
+    "options": [
+      "Nitrogen",
+      "Oxygen",
+      "Carbon dioxide",
+      "Argon"
+    ],
+    "fact": "Nitrogen makes up about 78% of the air; oxygen is about 21%.",
+    "source": "Atmosphere of Earth"
+  },
+  {
+    "id": "q047",
+    "category": "Science & Space",
+    "type": "choice",
+    "question": "What is the most abundant element in the universe?",
+    "answer": "Hydrogen",
+    "options": [
+      "Hydrogen",
+      "Helium",
+      "Oxygen",
+      "Carbon"
+    ],
+    "fact": "Hydrogen makes up about three quarters of all normal matter in the universe by mass.",
+    "source": "Abundance of the chemical elements"
+  },
+  {
+    "id": "q048",
+    "category": "Science & Space",
+    "type": "truefalse",
+    "question": "Old church windows are thicker at the bottom because glass slowly flows over centuries.",
+    "answer": false,
+    "fact": "Glass does not flow at room temperature; old panes are uneven because of how they were made, and were often fitted thick edge down.",
+    "source": "Glass"
+  },
+  {
+    "id": "q049",
+    "category": "Science & Space",
+    "type": "truefalse",
+    "question": "A lightning bolt is hotter than the surface of the Sun.",
+    "answer": true,
+    "fact": "Lightning can heat the air to about 30,000 °C, roughly five times hotter than the Sun's surface.",
+    "source": "Lightning"
+  },
+  {
+    "id": "q050",
+    "category": "Science & Space",
+    "type": "truefalse",
+    "question": "Bananas are slightly radioactive.",
+    "answer": true,
+    "fact": "Bananas contain potassium, a small part of which is radioactive potassium-40.",
+    "source": "Banana equivalent dose"
+  },
+  {
+    "id": "q051",
+    "category": "Science & Space",
+    "type": "truefalse",
+    "question": "Sound can travel through the vacuum of space.",
+    "answer": false,
+    "fact": "Sound needs something to travel through, such as air or water, so it can't cross a vacuum.",
+    "source": "Sound"
+  },
+  {
+    "id": "q052",
+    "category": "Science & Space",
+    "type": "number",
+    "question": "In what year was Pluto reclassified as a dwarf planet?",
+    "answer": 2006,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "The International Astronomical Union reclassified Pluto as a dwarf planet in 2006.",
+    "source": "Pluto"
+  },
+  {
+    "id": "q053",
+    "category": "Science & Space",
+    "type": "choice",
+    "question": "Which metal is liquid at room temperature?",
+    "answer": "Mercury",
+    "options": [
+      "Mercury",
+      "Lead",
+      "Tin",
+      "Sodium"
+    ],
+    "fact": "Mercury is the only metal that is liquid at standard room temperature and pressure.",
+    "source": "Mercury (element)"
+  },
+  {
+    "id": "q054",
+    "category": "Science & Space",
+    "type": "number",
+    "question": "In what year is Halley's Comet next expected to be seen from Earth?",
+    "answer": 2061,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "Halley's Comet returns about every 75-76 years; it was last seen in 1986 and is due back in 2061.",
+    "source": "Halley's Comet"
+  },
+  {
+    "id": "q055",
+    "category": "Science & Space",
+    "type": "choice",
+    "question": "Roughly how long does the International Space Station take to orbit Earth?",
+    "answer": "About 90 minutes",
+    "options": [
+      "About 90 minutes",
+      "About 9 minutes",
+      "About 24 hours",
+      "About a week"
+    ],
+    "fact": "The ISS orbits Earth roughly every 93 minutes, about 15.5 times a day, so astronauts see around 15 sunrises a day.",
+    "source": "International Space Station"
+  },
+  {
+    "id": "q056",
+    "category": "Science & Space",
+    "type": "choice",
+    "question": "What colour is a sunset on Mars?",
+    "answer": "Blue",
+    "options": [
+      "Blue",
+      "Red",
+      "Green",
+      "Purple"
+    ],
+    "fact": "Fine Martian dust scatters blue light forward, so sunsets on Mars look blue.",
+    "source": "Sunset"
+  },
+  {
+    "id": "q057",
+    "category": "Science & Space",
+    "type": "number",
+    "question": "In what year did Einstein present his general theory of relativity?",
+    "answer": 1915,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "Einstein presented general relativity to the Prussian Academy of Sciences in November 1915; the full paper was published in 1916.",
+    "source": "General relativity"
+  },
+  {
+    "id": "q058",
+    "category": "Science & Space",
+    "type": "choice",
+    "question": "Who discovered penicillin in 1928?",
+    "answer": "Alexander Fleming",
+    "options": [
+      "Alexander Fleming",
+      "Louis Pasteur",
+      "Marie Curie",
+      "Joseph Lister"
+    ],
+    "fact": "Alexander Fleming discovered penicillin in 1928 after noticing mould killing bacteria in a dish in his lab.",
+    "source": "Penicillin"
+  },
+  {
+    "id": "q059",
+    "category": "Science & Space",
+    "type": "number",
+    "question": "In what year did humans first walk on the Moon?",
+    "answer": 1969,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "Neil Armstrong and Buzz Aldrin landed on the Moon on 20 July 1969 (Apollo 11).",
+    "source": "Apollo 11"
+  },
+  {
+    "id": "q060",
+    "category": "Science & Space",
+    "type": "truefalse",
+    "question": "Earth's inner core is roughly as hot as the surface of the Sun.",
+    "answer": true,
+    "fact": "Earth's inner core is estimated at about 5,400 °C, comparable to the Sun's surface at about 5,500 °C.",
+    "source": "Earth's inner core"
+  },
+  {
+    "id": "q061",
+    "category": "Human Body & Health",
+    "type": "number",
+    "question": "How many bones are in an adult human body?",
+    "answer": 206,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "An adult human skeleton has 206 bones.",
+    "source": "Human skeleton"
+  },
+  {
+    "id": "q062",
+    "category": "Human Body & Health",
+    "type": "choice",
+    "question": "Roughly how many bones is a newborn baby born with?",
+    "answer": "About 270",
+    "options": [
+      "About 270",
+      "About 206",
+      "About 150",
+      "About 500"
+    ],
+    "fact": "Babies are born with around 270 bones; some fuse together as they grow, leaving about 206 in adults.",
+    "source": "Human skeleton"
+  },
+  {
+    "id": "q063",
+    "category": "Human Body & Health",
+    "type": "choice",
+    "question": "Where is the smallest bone in the human body?",
+    "answer": "In the ear",
+    "options": [
+      "In the ear",
+      "In the toe",
+      "In the finger",
+      "In the nose"
+    ],
+    "fact": "The stapes, in the middle ear, is the smallest bone in the body, about 3 mm long.",
+    "source": "Stapes"
+  },
+  {
+    "id": "q064",
+    "category": "Human Body & Health",
+    "type": "choice",
+    "question": "What is the largest organ of the human body?",
+    "answer": "Skin",
+    "options": [
+      "Skin",
+      "Liver",
+      "Lungs",
+      "Brain"
+    ],
+    "fact": "The skin is the body's largest organ.",
+    "source": "Human skin"
+  },
+  {
+    "id": "q065",
+    "category": "Human Body & Health",
+    "type": "choice",
+    "question": "What is the longest bone in the human body?",
+    "answer": "Femur (thigh bone)",
+    "options": [
+      "Femur (thigh bone)",
+      "Tibia (shin bone)",
+      "Humerus (upper arm)",
+      "Spine"
+    ],
+    "fact": "The femur, or thigh bone, is the longest and strongest bone in the body.",
+    "source": "Femur"
+  },
+  {
+    "id": "q066",
+    "category": "Human Body & Health",
+    "type": "choice",
+    "question": "Which acid does the human stomach produce?",
+    "answer": "Hydrochloric acid",
+    "options": [
+      "Hydrochloric acid",
+      "Sulphuric acid",
+      "Citric acid",
+      "Nitric acid"
+    ],
+    "fact": "Gastric juice contains hydrochloric acid.",
+    "source": "Gastric acid"
+  },
+  {
+    "id": "q067",
+    "category": "Human Body & Health",
+    "type": "choice",
+    "question": "Roughly how many times does a human heart beat in a day?",
+    "answer": "About 100,000",
+    "options": [
+      "About 100,000",
+      "About 10,000",
+      "About 1 million",
+      "About 1,000"
+    ],
+    "fact": "At around 70 beats a minute, a heart beats about 100,000 times a day.",
+    "source": "Heart rate"
+  },
+  {
+    "id": "q068",
+    "category": "Human Body & Health",
+    "type": "number",
+    "question": "How many teeth does a full adult set have, including wisdom teeth?",
+    "answer": 32,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "A full adult set has 32 teeth, including four wisdom teeth.",
+    "source": "Human tooth"
+  },
+  {
+    "id": "q069",
+    "category": "Human Body & Health",
+    "type": "number",
+    "question": "How many baby (milk) teeth does a child have?",
+    "answer": 20,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "Children have 20 baby teeth.",
+    "source": "Deciduous teeth"
+  },
+  {
+    "id": "q070",
+    "category": "Human Body & Health",
+    "type": "truefalse",
+    "question": "Different parts of the tongue taste different flavours (the 'tongue map').",
+    "answer": false,
+    "fact": "The tongue map is a myth: every part of the tongue that has taste buds can sense all five basic tastes.",
+    "source": "Tongue map"
+  },
+  {
+    "id": "q071",
+    "category": "Human Body & Health",
+    "type": "truefalse",
+    "question": "Humans use only 10% of their brains.",
+    "answer": false,
+    "fact": "Brain scans show that we use virtually all of our brain, just not all at the same moment.",
+    "source": "Ten percent of the brain myth"
+  },
+  {
+    "id": "q072",
+    "category": "Human Body & Health",
+    "type": "truefalse",
+    "question": "Fingernails grow faster than toenails.",
+    "answer": true,
+    "fact": "Fingernails grow about twice as fast as toenails.",
+    "source": "Nail (anatomy)"
+  },
+  {
+    "id": "q073",
+    "category": "Human Body & Health",
+    "type": "truefalse",
+    "question": "The cornea of the eye has no blood supply.",
+    "answer": true,
+    "fact": "The cornea has no blood vessels; it gets oxygen straight from the air and nutrients from the fluid inside the eye.",
+    "source": "Cornea"
+  },
+  {
+    "id": "q074",
+    "category": "Human Body & Health",
+    "type": "choice",
+    "question": "Which blood type is the most common in the world?",
+    "answer": "O positive",
+    "options": [
+      "O positive",
+      "A positive",
+      "B positive",
+      "AB negative"
+    ],
+    "fact": "O positive is the most common blood type worldwide.",
+    "source": "Blood type"
+  },
+  {
+    "id": "q075",
+    "category": "Human Body & Health",
+    "type": "truefalse",
+    "question": "Human red blood cells have no nucleus.",
+    "answer": true,
+    "fact": "Mature human red blood cells lose their nucleus, which leaves more room for haemoglobin.",
+    "source": "Red blood cell"
+  },
+  {
+    "id": "q076",
+    "category": "Human Body & Health",
+    "type": "choice",
+    "question": "What is the medical name for hiccups?",
+    "answer": "Singultus",
+    "options": [
+      "Singultus",
+      "Sternutation",
+      "Borborygmus",
+      "Eructation"
+    ],
+    "fact": "The medical term for hiccups is singultus. (Sternutation is sneezing, borborygmus is stomach rumbling, eructation is burping.)",
+    "source": "Hiccup"
+  },
+  {
+    "id": "q077",
+    "category": "Human Body & Health",
+    "type": "choice",
+    "question": "When you hit your 'funny bone', what are you actually hitting?",
+    "answer": "A nerve",
+    "options": [
+      "A nerve",
+      "A bone",
+      "A tendon",
+      "A muscle"
+    ],
+    "fact": "The 'funny bone' is the ulnar nerve, where it passes close to the skin at the elbow.",
+    "source": "Ulnar nerve"
+  },
+  {
+    "id": "q078",
+    "category": "Human Body & Health",
+    "type": "number",
+    "question": "What is normal human body temperature in °C, roughly?",
+    "answer": 37,
+    "tolerance": 0.5,
+    "unit": "°C",
+    "fact": "Normal body temperature is about 37 °C.",
+    "source": "Human body temperature"
+  },
+  {
+    "id": "q079",
+    "category": "Human Body & Health",
+    "type": "choice",
+    "question": "Which vitamin does your skin make when exposed to sunlight?",
+    "answer": "Vitamin D",
+    "options": [
+      "Vitamin D",
+      "Vitamin C",
+      "Vitamin A",
+      "Vitamin B12"
+    ],
+    "fact": "Skin makes vitamin D when exposed to ultraviolet B light from the Sun.",
+    "source": "Vitamin D"
+  },
+  {
+    "id": "q080",
+    "category": "Human Body & Health",
+    "type": "choice",
+    "question": "Lack of which vitamin causes scurvy?",
+    "answer": "Vitamin C",
+    "options": [
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin A",
+      "Vitamin K"
+    ],
+    "fact": "Scurvy is caused by a lack of vitamin C.",
+    "source": "Scurvy"
+  },
+  {
+    "id": "q081",
+    "category": "Human Body & Health",
+    "type": "choice",
+    "question": "Which organ produces insulin?",
+    "answer": "Pancreas",
+    "options": [
+      "Pancreas",
+      "Liver",
+      "Kidney",
+      "Spleen"
+    ],
+    "fact": "Insulin is made by the beta cells of the pancreas.",
+    "source": "Insulin"
+  },
+  {
+    "id": "q082",
+    "category": "Human Body & Health",
+    "type": "number",
+    "question": "How many chromosomes are in a typical human body cell?",
+    "answer": 46,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "A typical human cell has 46 chromosomes, in 23 pairs.",
+    "source": "Karyotype"
+  },
+  {
+    "id": "q083",
+    "category": "Human Body & Health",
+    "type": "choice",
+    "question": "Roughly how much blood is in an adult human body?",
+    "answer": "About 5 litres",
+    "options": [
+      "About 5 litres",
+      "About 1 litre",
+      "About 15 litres",
+      "About 25 litres"
+    ],
+    "fact": "An average adult has about 5 litres of blood.",
+    "source": "Blood volume"
+  },
+  {
+    "id": "q084",
+    "category": "Human Body & Health",
+    "type": "truefalse",
+    "question": "The left lung is smaller than the right lung.",
+    "answer": true,
+    "fact": "The left lung is smaller to make room for the heart, and has two lobes to the right lung's three.",
+    "source": "Lung"
+  },
+  {
+    "id": "q085",
+    "category": "Human Body & Health",
+    "type": "choice",
+    "question": "Which is the only bone in the human body that doesn't connect to any other bone?",
+    "answer": "Hyoid",
+    "options": [
+      "Hyoid",
+      "Patella",
+      "Coccyx",
+      "Stapes"
+    ],
+    "fact": "The hyoid bone in the throat, which supports the tongue, isn't connected to any other bone.",
+    "source": "Hyoid bone"
+  },
+  {
+    "id": "q086",
+    "category": "Human Body & Health",
+    "type": "truefalse",
+    "question": "Identical twins have identical fingerprints.",
+    "answer": false,
+    "fact": "Identical twins share DNA but have different fingerprints, which are shaped by conditions in the womb.",
+    "source": "Fingerprint"
+  },
+  {
+    "id": "q087",
+    "category": "Human Body & Health",
+    "type": "truefalse",
+    "question": "Brain tissue itself cannot feel pain.",
+    "answer": true,
+    "fact": "The brain has no pain receptors, which is why some brain surgery is done while the patient is awake.",
+    "source": "Brain"
+  },
+  {
+    "id": "q088",
+    "category": "Human Body & Health",
+    "type": "truefalse",
+    "question": "Cracking your knuckles causes arthritis.",
+    "answer": false,
+    "fact": "Studies have found no link between knuckle cracking and arthritis.",
+    "source": "Cracking joints"
+  },
+  {
+    "id": "q089",
+    "category": "Human Body & Health",
+    "type": "truefalse",
+    "question": "Hair and nails keep growing after death.",
+    "answer": false,
+    "fact": "They don't; skin dries out and shrinks back after death, which makes hair and nails look longer.",
+    "source": "Hair"
+  },
+  {
+    "id": "q090",
+    "category": "Human Body & Health",
+    "type": "truefalse",
+    "question": "Bacteria in the body outnumber human cells by about ten to one.",
+    "answer": false,
+    "fact": "The old 10-to-1 figure is wrong: a 2016 estimate found bacterial and human cells in roughly equal numbers.",
+    "source": "Human microbiome"
+  },
+  {
+    "id": "q091",
+    "category": "History & Famous People",
+    "type": "truefalse",
+    "question": "Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid of Giza.",
+    "answer": true,
+    "fact": "The Great Pyramid was built around 2560 BC, about 2,500 years before Cleopatra (died 30 BC); the Moon landing came about 2,000 years after her.",
+    "source": "Cleopatra"
+  },
+  {
+    "id": "q092",
+    "category": "History & Famous People",
+    "type": "truefalse",
+    "question": "Oxford University is older than the Aztec Empire.",
+    "answer": true,
+    "fact": "Teaching at Oxford began by 1096; the Aztec capital Tenochtitlan was founded in 1325.",
+    "source": "University of Oxford"
+  },
+  {
+    "id": "q093",
+    "category": "History & Famous People",
+    "type": "truefalse",
+    "question": "Napoleon was unusually short.",
+    "answer": false,
+    "fact": "Napoleon was about 1.69 m (5 ft 7 in), average or above for his time; confusion between French and English inches helped spread the myth.",
+    "source": "Napoleon complex"
+  },
+  {
+    "id": "q094",
+    "category": "History & Famous People",
+    "type": "truefalse",
+    "question": "Viking warriors wore horned helmets.",
+    "answer": false,
+    "fact": "No horned Viking helmet has ever been found; the image comes largely from 19th-century costume designs for Wagner's operas.",
+    "source": "Vikings"
+  },
+  {
+    "id": "q095",
+    "category": "History & Famous People",
+    "type": "choice",
+    "question": "Roughly how long did the Anglo-Zanzibar War of 1896, the shortest war on record, last?",
+    "answer": "Under an hour",
+    "options": [
+      "Under an hour",
+      "One day",
+      "One week",
+      "One month"
+    ],
+    "fact": "The Anglo-Zanzibar War of 1896 lasted roughly 38-45 minutes.",
+    "source": "Anglo-Zanzibar War"
+  },
+  {
+    "id": "q096",
+    "category": "History & Famous People",
+    "type": "number",
+    "question": "How many years did the Hundred Years' War actually last?",
+    "answer": 116,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "The Hundred Years' War ran from 1337 to 1453: 116 years.",
+    "source": "Hundred Years' War"
+  },
+  {
+    "id": "q097",
+    "category": "History & Famous People",
+    "type": "number",
+    "question": "In what year did the Great Fire of London happen?",
+    "answer": 1666,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "The Great Fire of London burned for four days in September 1666.",
+    "source": "Great Fire of London"
+  },
+  {
+    "id": "q098",
+    "category": "History & Famous People",
+    "type": "number",
+    "question": "In what year did the Titanic sink?",
+    "answer": 1912,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "The Titanic sank on 15 April 1912 on her maiden voyage.",
+    "source": "Titanic"
+  },
+  {
+    "id": "q099",
+    "category": "History & Famous People",
+    "type": "number",
+    "question": "In what year did the Berlin Wall fall?",
+    "answer": 1989,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "The Berlin Wall was opened on 9 November 1989.",
+    "source": "Berlin Wall"
+  },
+  {
+    "id": "q100",
+    "category": "History & Famous People",
+    "type": "choice",
+    "question": "Who was the first person in space?",
+    "answer": "Yuri Gagarin",
+    "options": [
+      "Yuri Gagarin",
+      "Neil Armstrong",
+      "Alan Shepard",
+      "John Glenn"
+    ],
+    "fact": "Yuri Gagarin became the first person in space on 12 April 1961.",
+    "source": "Yuri Gagarin"
+  },
+  {
+    "id": "q101",
+    "category": "History & Famous People",
+    "type": "choice",
+    "question": "Who was the first woman in space?",
+    "answer": "Valentina Tereshkova",
+    "options": [
+      "Valentina Tereshkova",
+      "Sally Ride",
+      "Svetlana Savitskaya",
+      "Helen Sharman"
+    ],
+    "fact": "Valentina Tereshkova flew into space in 1963.",
+    "source": "Valentina Tereshkova"
+  },
+  {
+    "id": "q102",
+    "category": "History & Famous People",
+    "type": "truefalse",
+    "question": "The Great Pyramid of Giza was built by slaves.",
+    "answer": false,
+    "fact": "Archaeological evidence such as workers' villages and tombs shows the pyramids were built by paid labourers, not slaves.",
+    "source": "Egyptian pyramid construction techniques"
+  },
+  {
+    "id": "q103",
+    "category": "History & Famous People",
+    "type": "truefalse",
+    "question": "Most educated people in the Middle Ages believed the Earth was flat.",
+    "answer": false,
+    "fact": "Educated medieval Europeans knew the Earth was round; the 'flat Earth' belief is largely a 19th-century myth.",
+    "source": "Myth of the flat Earth"
+  },
+  {
+    "id": "q104",
+    "category": "History & Famous People",
+    "type": "choice",
+    "question": "Who was the first person to win Nobel Prizes in two different sciences?",
+    "answer": "Marie Curie",
+    "options": [
+      "Marie Curie",
+      "Albert Einstein",
+      "Linus Pauling",
+      "Niels Bohr"
+    ],
+    "fact": "Marie Curie won the Nobel Prize in Physics in 1903 and in Chemistry in 1911.",
+    "source": "Marie Curie"
+  },
+  {
+    "id": "q105",
+    "category": "History & Famous People",
+    "type": "choice",
+    "question": "Who was the first Roman emperor?",
+    "answer": "Augustus",
+    "options": [
+      "Augustus",
+      "Julius Caesar",
+      "Nero",
+      "Caligula"
+    ],
+    "fact": "Augustus was the first Roman emperor; Julius Caesar was dictator but never emperor.",
+    "source": "Augustus"
+  },
+  {
+    "id": "q106",
+    "category": "History & Famous People",
+    "type": "truefalse",
+    "question": "Abraham Lincoln is in the US National Wrestling Hall of Fame.",
+    "answer": true,
+    "fact": "Lincoln was a skilled wrestler in his youth, losing only one recorded match, and was honoured by the Hall of Fame in 1992.",
+    "source": "Abraham Lincoln"
+  },
+  {
+    "id": "q107",
+    "category": "History & Famous People",
+    "type": "choice",
+    "question": "Which famous scientist was offered the presidency of Israel in 1952?",
+    "answer": "Albert Einstein",
+    "options": [
+      "Albert Einstein",
+      "Sigmund Freud",
+      "Niels Bohr",
+      "J. Robert Oppenheimer"
+    ],
+    "fact": "Einstein was offered the largely ceremonial presidency of Israel in 1952 and declined.",
+    "source": "Albert Einstein"
+  },
+  {
+    "id": "q108",
+    "category": "History & Famous People",
+    "type": "number",
+    "question": "In what year was the Eiffel Tower completed?",
+    "answer": 1889,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "The Eiffel Tower was completed in 1889 for the Paris World's Fair.",
+    "source": "Eiffel Tower"
+  },
+  {
+    "id": "q109",
+    "category": "History & Famous People",
+    "type": "number",
+    "question": "In what year was Magna Carta sealed?",
+    "answer": 1215,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "King John sealed Magna Carta in 1215.",
+    "source": "Magna Carta"
+  },
+  {
+    "id": "q110",
+    "category": "History & Famous People",
+    "type": "number",
+    "question": "For how many years did Queen Elizabeth II reign?",
+    "answer": 70,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "Elizabeth II reigned for 70 years, from 1952 to 2022, the longest of any British monarch.",
+    "source": "Elizabeth II"
+  },
+  {
+    "id": "q111",
+    "category": "History & Famous People",
+    "type": "choice",
+    "question": "Which monarch had the longest verified reign of any sovereign state's ruler?",
+    "answer": "Louis XIV of France",
+    "options": [
+      "Louis XIV of France",
+      "Queen Elizabeth II",
+      "Queen Victoria",
+      "Emperor Hirohito"
+    ],
+    "fact": "Louis XIV of France reigned for 72 years and 110 days (1643-1715).",
+    "source": "Louis XIV"
+  },
+  {
+    "id": "q112",
+    "category": "History & Famous People",
+    "type": "choice",
+    "question": "Where were the first modern Olympic Games held in 1896?",
+    "answer": "Athens",
+    "options": [
+      "Athens",
+      "Paris",
+      "London",
+      "Rome"
+    ],
+    "fact": "The first modern Olympics were held in Athens in 1896.",
+    "source": "1896 Summer Olympics"
+  },
+  {
+    "id": "q113",
+    "category": "History & Famous People",
+    "type": "choice",
+    "question": "Who discovered Tutankhamun's tomb in 1922?",
+    "answer": "Howard Carter",
+    "options": [
+      "Howard Carter",
+      "Lord Carnarvon",
+      "Flinders Petrie",
+      "Heinrich Schliemann"
+    ],
+    "fact": "Howard Carter found Tutankhamun's tomb in 1922; Lord Carnarvon funded the dig.",
+    "source": "Howard Carter"
+  },
+  {
+    "id": "q114",
+    "category": "History & Famous People",
+    "type": "truefalse",
+    "question": "Woolly mammoths were still alive when the Great Pyramid of Giza was built.",
+    "answer": true,
+    "fact": "A small population of mammoths survived on Wrangel Island until about 4,000 years ago, centuries after the Great Pyramid was built (around 2560 BC).",
+    "source": "Woolly mammoth"
+  },
+  {
+    "id": "q115",
+    "category": "History & Famous People",
+    "type": "choice",
+    "question": "Which famous person was born on exactly the same day as Charles Darwin?",
+    "answer": "Abraham Lincoln",
+    "options": [
+      "Abraham Lincoln",
+      "Queen Victoria",
+      "Charles Dickens",
+      "Napoleon"
+    ],
+    "fact": "Charles Darwin and Abraham Lincoln were both born on 12 February 1809.",
+    "source": "Charles Darwin"
+  },
+  {
+    "id": "q116",
+    "category": "History & Famous People",
+    "type": "number",
+    "question": "How many times was Mahatma Gandhi nominated for the Nobel Peace Prize?",
+    "answer": 5,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "Gandhi was nominated for the Nobel Peace Prize five times but never won it.",
+    "source": "Mahatma Gandhi"
+  },
+  {
+    "id": "q117",
+    "category": "History & Famous People",
+    "type": "number",
+    "question": "How old was Mozart when he died?",
+    "answer": 35,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "Wolfgang Amadeus Mozart died in 1791, aged 35.",
+    "source": "Wolfgang Amadeus Mozart"
+  },
+  {
+    "id": "q118",
+    "category": "History & Famous People",
+    "type": "choice",
+    "question": "Where was Saint Patrick, patron saint of Ireland, born?",
+    "answer": "Roman Britain",
+    "options": [
+      "Roman Britain",
+      "Ireland",
+      "Italy",
+      "France"
+    ],
+    "fact": "Saint Patrick was born in Roman Britain and was brought to Ireland as a slave.",
+    "source": "Saint Patrick"
+  },
+  {
+    "id": "q119",
+    "category": "History & Famous People",
+    "type": "number",
+    "question": "In what year was the Battle of Hastings?",
+    "answer": 1066,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "William of Normandy defeated King Harold at the Battle of Hastings in 1066.",
+    "source": "Battle of Hastings"
+  },
+  {
+    "id": "q120",
+    "category": "History & Famous People",
+    "type": "number",
+    "question": "In what year was William Shakespeare born?",
+    "answer": 1564,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "Shakespeare was born in Stratford-upon-Avon in 1564.",
+    "source": "William Shakespeare"
+  },
+  {
+    "id": "q121",
+    "category": "Places & Countries",
+    "type": "number",
+    "question": "How many time zones does Russia have?",
+    "answer": 11,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "Russia spans 11 time zones.",
+    "source": "Time in Russia"
+  },
+  {
+    "id": "q122",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "Which country uses the most time zones, counting its overseas territories?",
+    "answer": "France",
+    "options": [
+      "France",
+      "Russia",
+      "United States",
+      "United Kingdom"
+    ],
+    "fact": "Thanks to its overseas territories, France uses 12 time zones, more than any other country.",
+    "source": "Time in France"
+  },
+  {
+    "id": "q123",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "Which country has the longest coastline?",
+    "answer": "Canada",
+    "options": [
+      "Canada",
+      "Russia",
+      "Australia",
+      "Norway"
+    ],
+    "fact": "Canada has the world's longest coastline, over 240,000 km.",
+    "source": "Canada"
+  },
+  {
+    "id": "q124",
+    "category": "Places & Countries",
+    "type": "truefalse",
+    "question": "Australia is wider than the Moon.",
+    "answer": true,
+    "fact": "Australia is about 4,000 km across from east to west; the Moon's diameter is about 3,475 km.",
+    "source": "Australia"
+  },
+  {
+    "id": "q125",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "What is the capital of Australia?",
+    "answer": "Canberra",
+    "options": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Perth"
+    ],
+    "fact": "Canberra was purpose-built as a compromise capital between rivals Sydney and Melbourne.",
+    "source": "Canberra"
+  },
+  {
+    "id": "q126",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "What is the smallest country in the world?",
+    "answer": "Vatican City",
+    "options": [
+      "Vatican City",
+      "Monaco",
+      "San Marino",
+      "Liechtenstein"
+    ],
+    "fact": "Vatican City, at about 0.49 km², is the smallest country in the world.",
+    "source": "Vatican City"
+  },
+  {
+    "id": "q127",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "Lake Baikal, the world's deepest lake, is in which country?",
+    "answer": "Russia",
+    "options": [
+      "Russia",
+      "Canada",
+      "Mongolia",
+      "Kazakhstan"
+    ],
+    "fact": "Lake Baikal in Siberia is the deepest lake in the world, at about 1,640 m.",
+    "source": "Lake Baikal"
+  },
+  {
+    "id": "q128",
+    "category": "Places & Countries",
+    "type": "number",
+    "question": "How tall is Mount Everest, in metres (to within 50 m)?",
+    "answer": 8849,
+    "tolerance": 50,
+    "unit": "metres",
+    "fact": "Everest's official height, agreed by China and Nepal in 2020, is 8,848.86 m.",
+    "source": "Mount Everest"
+  },
+  {
+    "id": "q129",
+    "category": "Places & Countries",
+    "type": "truefalse",
+    "question": "Measured from base to summit, Mauna Kea in Hawaii is taller than Mount Everest.",
+    "answer": true,
+    "fact": "From its base on the sea floor, Mauna Kea rises over 10,000 m, though only about 4,200 m is above sea level.",
+    "source": "Mauna Kea"
+  },
+  {
+    "id": "q130",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "What is the largest desert in the world?",
+    "answer": "Antarctica",
+    "options": [
+      "Antarctica",
+      "Sahara",
+      "Gobi",
+      "Arabian Desert"
+    ],
+    "fact": "A desert is defined by how little rain or snow falls, so Antarctica is the largest; the Sahara is the largest hot desert.",
+    "source": "Desert"
+  },
+  {
+    "id": "q131",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "Which country has the most islands?",
+    "answer": "Sweden",
+    "options": [
+      "Sweden",
+      "Indonesia",
+      "Philippines",
+      "Greece"
+    ],
+    "fact": "Sweden has about 267,000 islands, more than any other country.",
+    "source": "Sweden"
+  },
+  {
+    "id": "q132",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "Which country has two capitals, Sucre and La Paz?",
+    "answer": "Bolivia",
+    "options": [
+      "Bolivia",
+      "Peru",
+      "Ecuador",
+      "Chile"
+    ],
+    "fact": "Sucre is Bolivia's constitutional capital; La Paz is the seat of government.",
+    "source": "Bolivia"
+  },
+  {
+    "id": "q133",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "Which city lies on two continents?",
+    "answer": "Istanbul",
+    "options": [
+      "Istanbul",
+      "Cairo",
+      "Moscow",
+      "Athens"
+    ],
+    "fact": "Istanbul sits on both sides of the Bosphorus, in Europe and in Asia.",
+    "source": "Istanbul"
+  },
+  {
+    "id": "q134",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "What is Scotland's national animal?",
+    "answer": "Unicorn",
+    "options": [
+      "Unicorn",
+      "Stag",
+      "Golden eagle",
+      "Highland cow"
+    ],
+    "fact": "Scotland's national animal is the unicorn.",
+    "source": "Unicorn"
+  },
+  {
+    "id": "q135",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "Which country is completely surrounded by South Africa?",
+    "answer": "Lesotho",
+    "options": [
+      "Lesotho",
+      "Eswatini",
+      "Botswana",
+      "Namibia"
+    ],
+    "fact": "Lesotho is entirely surrounded by South Africa; Eswatini also borders Mozambique.",
+    "source": "Lesotho"
+  },
+  {
+    "id": "q136",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "Which country has the only non-rectangular national flag?",
+    "answer": "Nepal",
+    "options": [
+      "Nepal",
+      "Bhutan",
+      "Switzerland",
+      "Qatar"
+    ],
+    "fact": "Nepal's flag is made of two stacked triangles; it is the only national flag that isn't rectangular.",
+    "source": "Flag of Nepal"
+  },
+  {
+    "id": "q137",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "Where is the lowest point on land on Earth?",
+    "answer": "The shore of the Dead Sea",
+    "options": [
+      "The shore of the Dead Sea",
+      "Death Valley",
+      "The Caspian Sea shore",
+      "The Netherlands"
+    ],
+    "fact": "The shore of the Dead Sea is about 440 m below sea level (2025), the lowest land on Earth, and it keeps getting lower as the sea shrinks.",
+    "source": "Dead Sea"
+  },
+  {
+    "id": "q138",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "Which country has the most pyramids?",
+    "answer": "Sudan",
+    "options": [
+      "Sudan",
+      "Egypt",
+      "Mexico",
+      "Peru"
+    ],
+    "fact": "Sudan has around 200-255 ancient pyramids, roughly twice as many as Egypt.",
+    "source": "Nubian pyramids"
+  },
+  {
+    "id": "q139",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "Which country has had the largest population since 2023?",
+    "answer": "India",
+    "options": [
+      "India",
+      "China",
+      "United States",
+      "Indonesia"
+    ],
+    "fact": "India overtook China as the world's most populous country in 2023.",
+    "source": "Demographics of India"
+  },
+  {
+    "id": "q140",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "From which country did the United States buy Alaska in 1867?",
+    "answer": "Russia",
+    "options": [
+      "Russia",
+      "Canada",
+      "United Kingdom",
+      "Spain"
+    ],
+    "fact": "The US bought Alaska from Russia in 1867 for $7.2 million.",
+    "source": "Alaska Purchase"
+  },
+  {
+    "id": "q141",
+    "category": "Places & Countries",
+    "type": "number",
+    "question": "How many countries are there in Africa (UN member states)?",
+    "answer": 54,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "Africa has 54 countries that are UN member states.",
+    "source": "Africa"
+  },
+  {
+    "id": "q142",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "Which of these countries does NOT share a border with Brazil?",
+    "answer": "Chile",
+    "options": [
+      "Chile",
+      "Peru",
+      "Bolivia",
+      "Colombia"
+    ],
+    "fact": "Brazil borders every South American country except Chile and Ecuador.",
+    "source": "Brazil"
+  },
+  {
+    "id": "q143",
+    "category": "Places & Countries",
+    "type": "truefalse",
+    "question": "The Great Wall of China is visible from the Moon with the naked eye.",
+    "answer": false,
+    "fact": "It isn't; even from low Earth orbit the Great Wall is very hard to spot without help.",
+    "source": "Great Wall of China"
+  },
+  {
+    "id": "q144",
+    "category": "Places & Countries",
+    "type": "truefalse",
+    "question": "Monaco is smaller than New York's Central Park.",
+    "answer": true,
+    "fact": "Monaco covers about 2 km²; Central Park covers about 3.4 km².",
+    "source": "Monaco"
+  },
+  {
+    "id": "q145",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "What is the capital of Turkey?",
+    "answer": "Ankara",
+    "options": [
+      "Ankara",
+      "Istanbul",
+      "Izmir",
+      "Antalya"
+    ],
+    "fact": "Ankara has been Turkey's capital since 1923; Istanbul is the largest city.",
+    "source": "Ankara"
+  },
+  {
+    "id": "q146",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "Which of these countries is 'doubly landlocked' (surrounded only by landlocked countries)?",
+    "answer": "Uzbekistan",
+    "options": [
+      "Uzbekistan",
+      "Kazakhstan",
+      "Mongolia",
+      "Bolivia"
+    ],
+    "fact": "Only Uzbekistan and Liechtenstein are doubly landlocked.",
+    "source": "Landlocked country"
+  },
+  {
+    "id": "q147",
+    "category": "Places & Countries",
+    "type": "choice",
+    "question": "Which city had the world's first underground railway, opened in 1863?",
+    "answer": "London",
+    "options": [
+      "London",
+      "Paris",
+      "New York",
+      "Budapest"
+    ],
+    "fact": "The Metropolitan Railway in London opened in 1863.",
+    "source": "London Underground"
+  },
+  {
+    "id": "q148",
+    "category": "Places & Countries",
+    "type": "truefalse",
+    "question": "The Pacific Ocean covers more of Earth's surface than all the land combined.",
+    "answer": true,
+    "fact": "The Pacific covers about 165 million km², more than Earth's total land area of about 149 million km².",
+    "source": "Pacific Ocean"
+  },
+  {
+    "id": "q149",
+    "category": "Places & Countries",
+    "type": "truefalse",
+    "question": "The Pacific end of the Panama Canal is further east than the Atlantic end.",
+    "answer": true,
+    "fact": "Because of the bend of the Panama isthmus, the canal's Pacific entrance lies east of its Atlantic entrance.",
+    "source": "Panama Canal"
+  },
+  {
+    "id": "q150",
+    "category": "Places & Countries",
+    "type": "truefalse",
+    "question": "Reno, Nevada is further west than Los Angeles.",
+    "answer": true,
+    "fact": "Reno is at about 119.8°W, Los Angeles at about 118.2°W.",
+    "source": "Reno, Nevada"
+  },
+  {
+    "id": "q151",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "The word 'muscle' comes from the Latin for which animal?",
+    "answer": "Mouse",
+    "options": [
+      "Mouse",
+      "Snake",
+      "Fish",
+      "Worm"
+    ],
+    "fact": "'Muscle' comes from the Latin musculus, 'little mouse', perhaps because a flexing muscle looks like a mouse moving under the skin.",
+    "source": "Muscle"
+  },
+  {
+    "id": "q152",
+    "category": "Words & Language",
+    "type": "number",
+    "question": "The word 'quarantine' comes from the Italian for how many days?",
+    "answer": 40,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "'Quarantine' comes from the Italian quaranta giorni, 'forty days', how long ships were isolated during plague outbreaks.",
+    "source": "Quarantine"
+  },
+  {
+    "id": "q153",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "The word 'salary' comes from the Latin word for what?",
+    "answer": "Salt",
+    "options": [
+      "Salt",
+      "Silver",
+      "Soldier",
+      "Grain"
+    ],
+    "fact": "'Salary' comes from the Latin salarium, which comes from sal, 'salt'.",
+    "source": "Salary"
+  },
+  {
+    "id": "q154",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "The word 'robot' was first used in a play from which country?",
+    "answer": "Czechoslovakia",
+    "options": [
+      "Czechoslovakia",
+      "Japan",
+      "Germany",
+      "United States"
+    ],
+    "fact": "'Robot' comes from Karel Čapek's 1920 Czech play R.U.R., from the Czech robota, 'forced labour'.",
+    "source": "Robot"
+  },
+  {
+    "id": "q155",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "What does 'disaster' literally mean?",
+    "answer": "Bad star",
+    "options": [
+      "Bad star",
+      "Big fall",
+      "Broken ship",
+      "Dark day"
+    ],
+    "fact": "'Disaster' comes from the Italian disastro, 'ill-starred', a misfortune blamed on the stars.",
+    "source": "Disaster"
+  },
+  {
+    "id": "q156",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "What does 'hippopotamus' literally mean?",
+    "answer": "River horse",
+    "options": [
+      "River horse",
+      "Big pig",
+      "Water cow",
+      "Fat mouth"
+    ],
+    "fact": "'Hippopotamus' comes from the Greek for 'river horse'.",
+    "source": "Hippopotamus"
+  },
+  {
+    "id": "q157",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "What does 'dinosaur' literally mean?",
+    "answer": "Terrible lizard",
+    "options": [
+      "Terrible lizard",
+      "Ancient beast",
+      "Giant bird",
+      "Thunder foot"
+    ],
+    "fact": "'Dinosaur' was coined in 1842 from the Greek deinos ('terrible') and sauros ('lizard').",
+    "source": "Dinosaur"
+  },
+  {
+    "id": "q158",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "Which of these is the longest common English word with none of the vowels a, e, i, o or u?",
+    "answer": "Rhythms",
+    "options": [
+      "Rhythms",
+      "Crypts",
+      "Nymphs",
+      "Glyph"
+    ],
+    "fact": "'Rhythms', with seven letters, is the longest common English word with no a, e, i, o or u.",
+    "source": "English words without vowels"
+  },
+  {
+    "id": "q159",
+    "category": "Words & Language",
+    "type": "truefalse",
+    "question": "The word 'typewriter' can be typed using only the top row of letters on a keyboard.",
+    "answer": true,
+    "fact": "Every letter of 'typewriter' (t, y, p, e, w, r, i) is on the top row, QWERTYUIOP.",
+    "source": "QWERTY"
+  },
+  {
+    "id": "q160",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "What is a sentence that uses every letter of the alphabet called?",
+    "answer": "Pangram",
+    "options": [
+      "Pangram",
+      "Palindrome",
+      "Anagram",
+      "Lipogram"
+    ],
+    "fact": "A pangram uses every letter of the alphabet, as in 'The quick brown fox jumps over the lazy dog'.",
+    "source": "Pangram"
+  },
+  {
+    "id": "q161",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "Which language has the most native speakers?",
+    "answer": "Mandarin Chinese",
+    "options": [
+      "Mandarin Chinese",
+      "English",
+      "Spanish",
+      "Hindi"
+    ],
+    "fact": "Mandarin Chinese has the most native speakers; English has the most speakers in total, counting second-language speakers.",
+    "source": "List of languages by number of native speakers"
+  },
+  {
+    "id": "q162",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "The wireless technology Bluetooth is named after a king from which country?",
+    "answer": "Denmark",
+    "options": [
+      "Denmark",
+      "Finland",
+      "Sweden",
+      "England"
+    ],
+    "fact": "Bluetooth is named after Harald 'Bluetooth' Gormsson, a 10th-century king of Denmark (and, for a time, Norway).",
+    "source": "Bluetooth"
+  },
+  {
+    "id": "q163",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "Which English word has the most meanings in the Oxford English Dictionary?",
+    "answer": "Run",
+    "options": [
+      "Run",
+      "Set",
+      "Get",
+      "Go"
+    ],
+    "fact": "The verb 'run' has about 645 meanings in the Oxford English Dictionary, overtaking 'set'.",
+    "source": "Run"
+  },
+  {
+    "id": "q164",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "The word 'avocado' comes from the Nahuatl (Aztec) word for what?",
+    "answer": "Testicle",
+    "options": [
+      "Testicle",
+      "Green egg",
+      "Butter",
+      "Tree fruit"
+    ],
+    "fact": "'Avocado' comes, via Spanish, from the Nahuatl āhuacatl, which also meant 'testicle'.",
+    "source": "Avocado"
+  },
+  {
+    "id": "q165",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "What does the Japanese word 'tsunami' literally mean?",
+    "answer": "Harbour wave",
+    "options": [
+      "Harbour wave",
+      "Big wave",
+      "Earth shake",
+      "Sea wall"
+    ],
+    "fact": "'Tsunami' comes from the Japanese tsu ('harbour') and nami ('wave').",
+    "source": "Tsunami"
+  },
+  {
+    "id": "q166",
+    "category": "Words & Language",
+    "type": "number",
+    "question": "How many letters are in the Hawaiian alphabet?",
+    "answer": 13,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "The Hawaiian alphabet has 13 letters: five vowels and eight consonants, one of which is the glottal stop ʻokina.",
+    "source": "Hawaiian language"
+  },
+  {
+    "id": "q167",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "The word 'goodbye' is a shortened form of which phrase?",
+    "answer": "God be with ye",
+    "options": [
+      "God be with ye",
+      "Good day to you",
+      "Go by well",
+      "Good be the way"
+    ],
+    "fact": "'Goodbye' is a contraction of 'God be with ye'.",
+    "source": "Goodbye"
+  },
+  {
+    "id": "q168",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "The word 'clue' originally meant what?",
+    "answer": "A ball of thread",
+    "options": [
+      "A ball of thread",
+      "A footprint",
+      "A riddle",
+      "A key"
+    ],
+    "fact": "'Clue' comes from 'clew', a ball of thread, after the thread Theseus used to find his way out of the Labyrinth.",
+    "source": "Clue"
+  },
+  {
+    "id": "q169",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "The word 'whisky' comes from a Gaelic phrase meaning what?",
+    "answer": "Water of life",
+    "options": [
+      "Water of life",
+      "Fire water",
+      "Barley spirit",
+      "Golden drink"
+    ],
+    "fact": "'Whisky' comes from the Gaelic uisge beatha, 'water of life'.",
+    "source": "Whisky"
+  },
+  {
+    "id": "q170",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "The word 'lunatic' comes from the Latin word for what?",
+    "answer": "Moon",
+    "options": [
+      "Moon",
+      "Madness",
+      "Night",
+      "Wolf"
+    ],
+    "fact": "'Lunatic' comes from the Latin luna, 'moon', from the old belief that madness followed the Moon's phases.",
+    "source": "Lunacy"
+  },
+  {
+    "id": "q171",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "The abbreviation 'lb' for pound comes from which word?",
+    "answer": "Libra",
+    "options": [
+      "Libra",
+      "Libby",
+      "Liber",
+      "Lobe"
+    ],
+    "fact": "'lb' is short for the Latin libra, a Roman unit of weight.",
+    "source": "Pound (mass)"
+  },
+  {
+    "id": "q172",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "The ampersand (&) is a stylised version of which Latin word?",
+    "answer": "Et",
+    "options": [
+      "Et",
+      "Ad",
+      "Ac",
+      "Est"
+    ],
+    "fact": "The & sign developed from a joined-up 'e' and 't', the Latin et, 'and'.",
+    "source": "Ampersand"
+  },
+  {
+    "id": "q173",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "What is the dot over a lowercase i or j called?",
+    "answer": "Tittle",
+    "options": [
+      "Tittle",
+      "Jot",
+      "Tilde",
+      "Umlaut"
+    ],
+    "fact": "The dot over a lowercase i or j is called a tittle.",
+    "source": "Tittle"
+  },
+  {
+    "id": "q174",
+    "category": "Words & Language",
+    "type": "truefalse",
+    "question": "The word 'emoji' comes from the English word 'emotion'.",
+    "answer": false,
+    "fact": "'Emoji' is Japanese: e ('picture') + moji ('character'). The resemblance to 'emotion' is a coincidence.",
+    "source": "Emoji"
+  },
+  {
+    "id": "q175",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "The word 'bankrupt' comes from the Italian for what?",
+    "answer": "Broken bench",
+    "options": [
+      "Broken bench",
+      "Empty purse",
+      "Closed door",
+      "Lost coin"
+    ],
+    "fact": "'Bankrupt' comes from the Italian banca rotta, 'broken bench', referring to a moneylender's counter.",
+    "source": "Bankruptcy"
+  },
+  {
+    "id": "q176",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "What did the word 'pineapple' originally mean in English?",
+    "answer": "Pine cone",
+    "options": [
+      "Pine cone",
+      "A type of apple",
+      "A pine tree",
+      "A palm fruit"
+    ],
+    "fact": "'Pineapple' first meant a pine cone; it was later applied to the tropical fruit because it looks like one.",
+    "source": "Pineapple"
+  },
+  {
+    "id": "q177",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "The name 'Canada' is thought to come from an Iroquoian word meaning what?",
+    "answer": "Village",
+    "options": [
+      "Village",
+      "Big land",
+      "Cold water",
+      "North"
+    ],
+    "fact": "'Canada' is thought to come from kanata, an Iroquoian word for 'village' or 'settlement'.",
+    "source": "Name of Canada"
+  },
+  {
+    "id": "q178",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "What is the most commonly used letter in written English?",
+    "answer": "E",
+    "options": [
+      "E",
+      "A",
+      "T",
+      "S"
+    ],
+    "fact": "E is the most frequent letter in English, followed by T and A.",
+    "source": "Letter frequency"
+  },
+  {
+    "id": "q179",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "Which country has the most languages spoken in it?",
+    "answer": "Papua New Guinea",
+    "options": [
+      "Papua New Guinea",
+      "India",
+      "Nigeria",
+      "Indonesia"
+    ],
+    "fact": "Papua New Guinea has over 800 living languages, more than any other country.",
+    "source": "Languages of Papua New Guinea"
+  },
+  {
+    "id": "q180",
+    "category": "Words & Language",
+    "type": "choice",
+    "question": "The word 'mortgage' literally means what in Old French?",
+    "answer": "Death pledge",
+    "options": [
+      "Death pledge",
+      "House loan",
+      "Bank promise",
+      "Long debt"
+    ],
+    "fact": "'Mortgage' comes from Old French for 'death pledge': the deal 'dies' when the debt is paid or the payments stop.",
+    "source": "Mortgage loan"
+  },
+  {
+    "id": "q181",
+    "category": "Arts, Entertainment & Sport",
+    "type": "number",
+    "question": "In what year was the Mona Lisa stolen from the Louvre?",
+    "answer": 1911,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "The Mona Lisa was stolen from the Louvre in 1911 by Vincenzo Peruggia and recovered in 1913.",
+    "source": "Mona Lisa"
+  },
+  {
+    "id": "q182",
+    "category": "Arts, Entertainment & Sport",
+    "type": "truefalse",
+    "question": "Beethoven composed his Ninth Symphony while he was profoundly deaf.",
+    "answer": true,
+    "fact": "Beethoven was almost completely deaf when he wrote the Ninth Symphony, first performed in 1824.",
+    "source": "Symphony No. 9 (Beethoven)"
+  },
+  {
+    "id": "q183",
+    "category": "Arts, Entertainment & Sport",
+    "type": "choice",
+    "question": "Which board game grew out of 'The Landlord's Game', invented by Lizzie Magie?",
+    "answer": "Monopoly",
+    "options": [
+      "Monopoly",
+      "Cluedo",
+      "Scrabble",
+      "The Game of Life"
+    ],
+    "fact": "Lizzie Magie patented The Landlord's Game in 1904 to show the problems with monopolies; it became Monopoly.",
+    "source": "The Landlord's Game"
+  },
+  {
+    "id": "q184",
+    "category": "Arts, Entertainment & Sport",
+    "type": "choice",
+    "question": "Nintendo was founded in 1889 to make what?",
+    "answer": "Playing cards",
+    "options": [
+      "Playing cards",
+      "Toys",
+      "Clocks",
+      "Bicycles"
+    ],
+    "fact": "Nintendo started out in 1889 making hanafuda playing cards in Kyoto.",
+    "source": "Nintendo"
+  },
+  {
+    "id": "q185",
+    "category": "Arts, Entertainment & Sport",
+    "type": "choice",
+    "question": "Which astronaut hit golf balls on the Moon?",
+    "answer": "Alan Shepard",
+    "options": [
+      "Alan Shepard",
+      "Neil Armstrong",
+      "Buzz Aldrin",
+      "John Glenn"
+    ],
+    "fact": "Alan Shepard hit two golf balls on the Moon during Apollo 14 in 1971.",
+    "source": "Alan Shepard"
+  },
+  {
+    "id": "q186",
+    "category": "Arts, Entertainment & Sport",
+    "type": "truefalse",
+    "question": "Olympic gold medals are made mostly of silver.",
+    "answer": true,
+    "fact": "Olympic gold medals must be at least 92.5% silver, plated with about 6 g of gold.",
+    "source": "Olympic medal"
+  },
+  {
+    "id": "q187",
+    "category": "Arts, Entertainment & Sport",
+    "type": "number",
+    "question": "How long is a marathon, in kilometres (to one decimal place)?",
+    "answer": 42.2,
+    "tolerance": 0.1,
+    "unit": "km",
+    "fact": "A marathon is 42.195 km (26 miles 385 yards).",
+    "source": "Marathon"
+  },
+  {
+    "id": "q188",
+    "category": "Arts, Entertainment & Sport",
+    "type": "choice",
+    "question": "The modern marathon distance comes from the route at which city's Olympics?",
+    "answer": "London (1908)",
+    "options": [
+      "London (1908)",
+      "Athens (1896)",
+      "Paris (1900)",
+      "Stockholm (1912)"
+    ],
+    "fact": "The marathon distance was set by the route at the 1908 London Olympics and made official in 1921.",
+    "source": "Marathon"
+  },
+  {
+    "id": "q189",
+    "category": "Arts, Entertainment & Sport",
+    "type": "choice",
+    "question": "What is the oldest tennis tournament in the world?",
+    "answer": "Wimbledon",
+    "options": [
+      "Wimbledon",
+      "US Open",
+      "French Open",
+      "Australian Open"
+    ],
+    "fact": "Wimbledon was first held in 1877.",
+    "source": "The Championships, Wimbledon"
+  },
+  {
+    "id": "q190",
+    "category": "Arts, Entertainment & Sport",
+    "type": "choice",
+    "question": "Roughly how many different positions can a Rubik's Cube be in?",
+    "answer": "43 quintillion",
+    "options": [
+      "43 quintillion",
+      "43 million",
+      "43 billion",
+      "4,300"
+    ],
+    "fact": "A Rubik's Cube has 43,252,003,274,489,856,000 possible positions.",
+    "source": "Rubik's Cube"
+  },
+  {
+    "id": "q191",
+    "category": "Arts, Entertainment & Sport",
+    "type": "number",
+    "question": "In what year was the first Harry Potter book published?",
+    "answer": 1997,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "Harry Potter and the Philosopher's Stone was published in 1997.",
+    "source": "Harry Potter and the Philosopher's Stone"
+  },
+  {
+    "id": "q192",
+    "category": "Arts, Entertainment & Sport",
+    "type": "choice",
+    "question": "Which is Shakespeare's longest play?",
+    "answer": "Hamlet",
+    "options": [
+      "Hamlet",
+      "Macbeth",
+      "King Lear",
+      "Othello"
+    ],
+    "fact": "Hamlet is Shakespeare's longest play; The Comedy of Errors is his shortest.",
+    "source": "Hamlet"
+  },
+  {
+    "id": "q193",
+    "category": "Arts, Entertainment & Sport",
+    "type": "truefalse",
+    "question": "Sherlock Holmes says 'Elementary, my dear Watson' in Arthur Conan Doyle's stories.",
+    "answer": false,
+    "fact": "The exact phrase never appears in Conan Doyle's stories; it was popularised by later films.",
+    "source": "Sherlock Holmes"
+  },
+  {
+    "id": "q194",
+    "category": "Arts, Entertainment & Sport",
+    "type": "truefalse",
+    "question": "Darth Vader says 'Luke, I am your father' in The Empire Strikes Back.",
+    "answer": false,
+    "fact": "The actual line is 'No, I am your father.'",
+    "source": "The Empire Strikes Back"
+  },
+  {
+    "id": "q195",
+    "category": "Arts, Entertainment & Sport",
+    "type": "choice",
+    "question": "Which 1928 cartoon does Disney count as Mickey Mouse's official debut?",
+    "answer": "Steamboat Willie",
+    "options": [
+      "Steamboat Willie",
+      "Fantasia",
+      "The Band Concert",
+      "Snow White"
+    ],
+    "fact": "Disney counts the release of Steamboat Willie, on 18 November 1928, as Mickey's debut; it was one of the first cartoons with synchronised sound.",
+    "source": "Steamboat Willie"
+  },
+  {
+    "id": "q196",
+    "category": "Arts, Entertainment & Sport",
+    "type": "choice",
+    "question": "Which country was Edvard Munch, painter of The Scream, from?",
+    "answer": "Norway",
+    "options": [
+      "Norway",
+      "Sweden",
+      "Germany",
+      "Denmark"
+    ],
+    "fact": "Edvard Munch was Norwegian; he made several versions of The Scream from 1893.",
+    "source": "The Scream"
+  },
+  {
+    "id": "q197",
+    "category": "Arts, Entertainment & Sport",
+    "type": "number",
+    "question": "How many players does a rugby union team have on the pitch?",
+    "answer": 15,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "A rugby union team has 15 players on the pitch; rugby league has 13.",
+    "source": "Rugby union"
+  },
+  {
+    "id": "q198",
+    "category": "Arts, Entertainment & Sport",
+    "type": "truefalse",
+    "question": "Tug of war was once an Olympic sport.",
+    "answer": true,
+    "fact": "Tug of war was part of the Summer Olympics from 1900 to 1920.",
+    "source": "Tug of war at the Summer Olympics"
+  },
+  {
+    "id": "q199",
+    "category": "Arts, Entertainment & Sport",
+    "type": "truefalse",
+    "question": "Olympic medals were once awarded for painting and sculpture.",
+    "answer": true,
+    "fact": "Art competitions were part of the Olympics from 1912 to 1948.",
+    "source": "Art competitions at the Summer Olympics"
+  },
+  {
+    "id": "q200",
+    "category": "Arts, Entertainment & Sport",
+    "type": "number",
+    "question": "What is Usain Bolt's 100 m world record, in seconds?",
+    "answer": 9.58,
+    "tolerance": 0,
+    "unit": "seconds",
+    "fact": "Usain Bolt ran 100 m in 9.58 seconds in Berlin in 2009.",
+    "source": "Usain Bolt"
+  },
+  {
+    "id": "q201",
+    "category": "Arts, Entertainment & Sport",
+    "type": "number",
+    "question": "How many keys does a standard piano have?",
+    "answer": 88,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "A standard modern piano has 88 keys: 52 white and 36 black.",
+    "source": "Piano"
+  },
+  {
+    "id": "q202",
+    "category": "Arts, Entertainment & Sport",
+    "type": "choice",
+    "question": "Who wrote Frankenstein?",
+    "answer": "Mary Shelley",
+    "options": [
+      "Mary Shelley",
+      "Bram Stoker",
+      "Percy Shelley",
+      "Edgar Allan Poe"
+    ],
+    "fact": "Mary Shelley published Frankenstein in 1818, when she was 20.",
+    "source": "Frankenstein"
+  },
+  {
+    "id": "q203",
+    "category": "Arts, Entertainment & Sport",
+    "type": "truefalse",
+    "question": "In Mary Shelley's novel, Frankenstein is the name of the monster.",
+    "answer": false,
+    "fact": "Victor Frankenstein is the scientist; his creation is never given a name.",
+    "source": "Frankenstein"
+  },
+  {
+    "id": "q204",
+    "category": "Arts, Entertainment & Sport",
+    "type": "truefalse",
+    "question": "Michelangelo painted the Sistine Chapel ceiling lying on his back.",
+    "answer": false,
+    "fact": "He painted standing up, on scaffolding he designed, craning his neck backwards.",
+    "source": "Sistine Chapel ceiling"
+  },
+  {
+    "id": "q205",
+    "category": "Arts, Entertainment & Sport",
+    "type": "choice",
+    "question": "In which country was Tetris created?",
+    "answer": "Soviet Union",
+    "options": [
+      "Soviet Union",
+      "Japan",
+      "United States",
+      "Finland"
+    ],
+    "fact": "Tetris was created by Alexey Pajitnov in Moscow in 1984.",
+    "source": "Tetris"
+  },
+  {
+    "id": "q206",
+    "category": "Arts, Entertainment & Sport",
+    "type": "choice",
+    "question": "Who is the best-selling fiction writer of all time, according to Guinness World Records?",
+    "answer": "Agatha Christie",
+    "options": [
+      "Agatha Christie",
+      "J.K. Rowling",
+      "Stephen King",
+      "Danielle Steel"
+    ],
+    "fact": "Agatha Christie is the best-selling fiction writer of all time, with an estimated 2 billion books sold.",
+    "source": "Agatha Christie"
+  },
+  {
+    "id": "q207",
+    "category": "Arts, Entertainment & Sport",
+    "type": "choice",
+    "question": "What was Pac-Man originally called in Japan?",
+    "answer": "Puck Man",
+    "options": [
+      "Puck Man",
+      "Pac Boy",
+      "Pakku",
+      "Munch Man"
+    ],
+    "fact": "Pac-Man was released in Japan in 1980 as Puck Man.",
+    "source": "Pac-Man"
+  },
+  {
+    "id": "q208",
+    "category": "Arts, Entertainment & Sport",
+    "type": "choice",
+    "question": "What was the first feature-length film made entirely with computer animation?",
+    "answer": "Toy Story",
+    "options": [
+      "Toy Story",
+      "Shrek",
+      "A Bug's Life",
+      "Antz"
+    ],
+    "fact": "Toy Story (1995) was the first entirely computer-animated feature film.",
+    "source": "Toy Story"
+  },
+  {
+    "id": "q209",
+    "category": "Arts, Entertainment & Sport",
+    "type": "number",
+    "question": "What is the highest possible break in snooker under normal conditions?",
+    "answer": 147,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "A maximum break in snooker is 147: all 15 reds with blacks, then all the colours.",
+    "source": "Maximum break"
+  },
+  {
+    "id": "q210",
+    "category": "Arts, Entertainment & Sport",
+    "type": "number",
+    "question": "Which number is at the top of a standard dartboard?",
+    "answer": 20,
+    "tolerance": 0,
+    "unit": "",
+    "fact": "On a standard dartboard, 20 is at the top, between 5 and 1.",
+    "source": "Darts"
+  },
+  {
+    "id": "q211",
+    "category": "Food & Drink",
+    "type": "truefalse",
+    "question": "Bananas are berries.",
+    "answer": true,
+    "fact": "Botanically, bananas are berries: fleshy fruits that develop from a single flower with one ovary.",
+    "source": "Berry (botany)"
+  },
+  {
+    "id": "q212",
+    "category": "Food & Drink",
+    "type": "truefalse",
+    "question": "Strawberries are berries.",
+    "answer": false,
+    "fact": "Botanically, strawberries are not berries; their 'seeds' on the outside are actually the fruits.",
+    "source": "Strawberry"
+  },
+  {
+    "id": "q213",
+    "category": "Food & Drink",
+    "type": "choice",
+    "question": "Botanically speaking, what are peanuts?",
+    "answer": "Legumes",
+    "options": [
+      "Legumes",
+      "Nuts",
+      "Seeds of a tree",
+      "Roots"
+    ],
+    "fact": "Peanuts are legumes, related to peas and beans, and they grow underground.",
+    "source": "Peanut"
+  },
+  {
+    "id": "q214",
+    "category": "Food & Drink",
+    "type": "choice",
+    "question": "What colour were most cultivated carrots before the 17th century?",
+    "answer": "Purple or yellow",
+    "options": [
+      "Purple or yellow",
+      "Orange",
+      "White",
+      "Red"
+    ],
+    "fact": "Orange carrots were developed in the Netherlands in the 17th century; earlier cultivated carrots were mostly purple or yellow.",
+    "source": "Carrot"
+  },
+  {
+    "id": "q215",
+    "category": "Food & Drink",
+    "type": "truefalse",
+    "question": "Botanically, a tomato is a fruit.",
+    "answer": true,
+    "fact": "A tomato is the fruit of the tomato plant (a berry, in fact), though it is cooked as a vegetable.",
+    "source": "Tomato"
+  },
+  {
+    "id": "q216",
+    "category": "Food & Drink",
+    "type": "truefalse",
+    "question": "A cashew nut grows on the outside of a fruit.",
+    "answer": true,
+    "fact": "Each cashew nut hangs below a fleshy 'cashew apple'.",
+    "source": "Cashew"
+  },
+  {
+    "id": "q217",
+    "category": "Food & Drink",
+    "type": "choice",
+    "question": "Roughly how long does a pineapple plant take to produce one pineapple?",
+    "answer": "About 2 years",
+    "options": [
+      "About 2 years",
+      "About 2 weeks",
+      "About 2 months",
+      "About 10 years"
+    ],
+    "fact": "A pineapple plant takes about 18 to 24 months to produce its first fruit.",
+    "source": "Pineapple"
+  },
+  {
+    "id": "q218",
+    "category": "Food & Drink",
+    "type": "choice",
+    "question": "Botanically, what is a coffee bean?",
+    "answer": "A seed",
+    "options": [
+      "A seed",
+      "A bean",
+      "A nut",
+      "A berry"
+    ],
+    "fact": "A coffee 'bean' is the seed of the coffee cherry.",
+    "source": "Coffee bean"
+  },
+  {
+    "id": "q219",
+    "category": "Food & Drink",
+    "type": "choice",
+    "question": "After water, what is the most widely consumed drink in the world?",
+    "answer": "Tea",
+    "options": [
+      "Tea",
+      "Coffee",
+      "Beer",
+      "Milk"
+    ],
+    "fact": "Tea is the world's most consumed drink after water.",
+    "source": "Tea"
+  },
+  {
+    "id": "q220",
+    "category": "Food & Drink",
+    "type": "choice",
+    "question": "Which chemical in chocolate makes it poisonous to dogs?",
+    "answer": "Theobromine",
+    "options": [
+      "Theobromine",
+      "Caffeine",
+      "Tannin",
+      "Capsaicin"
+    ],
+    "fact": "Dogs process theobromine much more slowly than humans, so chocolate can poison them.",
+    "source": "Theobromine poisoning"
+  },
+  {
+    "id": "q221",
+    "category": "Food & Drink",
+    "type": "truefalse",
+    "question": "Traditional Worcestershire sauce contains fish.",
+    "answer": true,
+    "fact": "Worcestershire sauce is traditionally made with fermented anchovies.",
+    "source": "Worcestershire sauce"
+  },
+  {
+    "id": "q222",
+    "category": "Food & Drink",
+    "type": "choice",
+    "question": "The croissant developed from the kipferl, a pastry from which country?",
+    "answer": "Austria",
+    "options": [
+      "Austria",
+      "France",
+      "Belgium",
+      "Switzerland"
+    ],
+    "fact": "The croissant is descended from the Austrian kipferl.",
+    "source": "Croissant"
+  },
+  {
+    "id": "q223",
+    "category": "Food & Drink",
+    "type": "truefalse",
+    "question": "Fortune cookies are a traditional Chinese food.",
+    "answer": false,
+    "fact": "Fortune cookies were popularised in California in the early 20th century, probably from a Japanese cracker; they are almost unknown in China.",
+    "source": "Fortune cookie"
+  },
+  {
+    "id": "q224",
+    "category": "Food & Drink",
+    "type": "truefalse",
+    "question": "Tomato ketchup was once sold as a medicine.",
+    "answer": true,
+    "fact": "In the 1830s tomato ketchup and 'tomato pills' were sold in the US as cures for things like indigestion.",
+    "source": "Ketchup"
+  },
+  {
+    "id": "q225",
+    "category": "Food & Drink",
+    "type": "choice",
+    "question": "Which is the most expensive spice by weight?",
+    "answer": "Saffron",
+    "options": [
+      "Saffron",
+      "Vanilla",
+      "Cardamom",
+      "Cinnamon"
+    ],
+    "fact": "Saffron is the most expensive spice by weight; each strand is hand-picked from a crocus flower.",
+    "source": "Saffron"
+  },
+  {
+    "id": "q226",
+    "category": "Food & Drink",
+    "type": "truefalse",
+    "question": "Most of the 'wasabi' served outside Japan is actually horseradish.",
+    "answer": true,
+    "fact": "Real wasabi is expensive, so most 'wasabi' outside Japan is horseradish and mustard coloured green.",
+    "source": "Wasabi"
+  },
+  {
+    "id": "q227",
+    "category": "Food & Drink",
+    "type": "choice",
+    "question": "Vanilla comes from which kind of plant?",
+    "answer": "An orchid",
+    "options": [
+      "An orchid",
+      "A palm",
+      "A lily",
+      "A cactus"
+    ],
+    "fact": "Vanilla comes from the pods of vanilla orchids.",
+    "source": "Vanilla"
+  },
+  {
+    "id": "q228",
+    "category": "Food & Drink",
+    "type": "truefalse",
+    "question": "Birds can't feel the burning heat of chilli peppers.",
+    "answer": true,
+    "fact": "Birds are insensitive to capsaicin, the chemical that makes chillies hot, so they eat them and spread the seeds.",
+    "source": "Capsaicin"
+  },
+  {
+    "id": "q229",
+    "category": "Food & Drink",
+    "type": "choice",
+    "question": "Under EU law, Champagne can only come from which country?",
+    "answer": "France",
+    "options": [
+      "France",
+      "Italy",
+      "Spain",
+      "Belgium"
+    ],
+    "fact": "In the EU, only sparkling wine from the Champagne region of France may be called Champagne.",
+    "source": "Champagne"
+  },
+  {
+    "id": "q230",
+    "category": "Food & Drink",
+    "type": "truefalse",
+    "question": "Botanically, an avocado is a berry.",
+    "answer": true,
+    "fact": "An avocado is a large berry with a single seed.",
+    "source": "Avocado"
+  },
+  {
+    "id": "q231",
+    "category": "Food & Drink",
+    "type": "choice",
+    "question": "Almonds are most closely related to which fruit?",
+    "answer": "Peach",
+    "options": [
+      "Peach",
+      "Apple",
+      "Grape",
+      "Orange"
+    ],
+    "fact": "Almonds and peaches are both in the genus Prunus; an almond is the seed of a fruit much like a peach.",
+    "source": "Almond"
+  },
+  {
+    "id": "q232",
+    "category": "Food & Drink",
+    "type": "truefalse",
+    "question": "Cabbage, broccoli, kale and Brussels sprouts are all the same plant species.",
+    "answer": true,
+    "fact": "They are all cultivated varieties of one species, Brassica oleracea.",
+    "source": "Brassica oleracea"
+  },
+  {
+    "id": "q233",
+    "category": "Food & Drink",
+    "type": "choice",
+    "question": "In which country was the Caesar salad invented?",
+    "answer": "Mexico",
+    "options": [
+      "Mexico",
+      "Italy",
+      "United States",
+      "Spain"
+    ],
+    "fact": "The Caesar salad was invented by Italian-born restaurateur Caesar Cardini in Tijuana, Mexico, in the 1920s.",
+    "source": "Caesar salad"
+  },
+  {
+    "id": "q234",
+    "category": "Food & Drink",
+    "type": "choice",
+    "question": "The sandwich is named after which kind of nobleman?",
+    "answer": "An earl",
+    "options": [
+      "An earl",
+      "A duke",
+      "A baron",
+      "A king"
+    ],
+    "fact": "The sandwich is named after John Montagu, 4th Earl of Sandwich.",
+    "source": "Sandwich"
+  },
+  {
+    "id": "q235",
+    "category": "Food & Drink",
+    "type": "truefalse",
+    "question": "Coca-Cola once contained cocaine.",
+    "answer": true,
+    "fact": "Early Coca-Cola contained coca leaf extract, which included cocaine; it was removed in the early 1900s.",
+    "source": "Coca-Cola"
+  },
+  {
+    "id": "q236",
+    "category": "Food & Drink",
+    "type": "choice",
+    "question": "What makes a popcorn kernel pop?",
+    "answer": "Water inside turns to steam",
+    "options": [
+      "Water inside turns to steam",
+      "Air expands",
+      "Oil gets inside",
+      "The sugar burns"
+    ],
+    "fact": "Water in the kernel turns to steam, and the pressure bursts the shell.",
+    "source": "Popcorn"
+  },
+  {
+    "id": "q237",
+    "category": "Food & Drink",
+    "type": "truefalse",
+    "question": "Nutmeg can cause hallucinations if eaten in large amounts.",
+    "answer": true,
+    "fact": "Large doses of nutmeg can cause hallucinations and poisoning, because of the compound myristicin.",
+    "source": "Nutmeg"
+  },
+  {
+    "id": "q238",
+    "category": "Food & Drink",
+    "type": "truefalse",
+    "question": "White chocolate contains no cocoa solids.",
+    "answer": true,
+    "fact": "White chocolate contains cocoa butter but none of the non-fat cocoa solids that make chocolate brown.",
+    "source": "White chocolate"
+  },
+  {
+    "id": "q239",
+    "category": "Food & Drink",
+    "type": "truefalse",
+    "question": "Apples float in water.",
+    "answer": true,
+    "fact": "Apples float because about a quarter of their volume is air.",
+    "source": "Apple bobbing"
+  },
+  {
+    "id": "q240",
+    "category": "Food & Drink",
+    "type": "choice",
+    "question": "Pound cake got its name because it was made with a pound of each of how many ingredients?",
+    "answer": "Four",
+    "options": [
+      "Four",
+      "Two",
+      "Six",
+      "Eight"
+    ],
+    "fact": "The original pound cake used a pound each of flour, butter, eggs and sugar.",
+    "source": "Pound cake"
+  },
+  {
+    "id": "q241",
+    "category": "Food & Drink",
+    "type": "truefalse",
+    "question": "A single shot of espresso has less caffeine than a regular mug of filter coffee.",
+    "answer": true,
+    "fact": "A single espresso has about 60-65 mg of caffeine; a mug of filter coffee usually has about 90-100 mg or more.",
+    "source": "Espresso"
+  },
+  {
+    "id": "q242",
+    "category": "Food & Drink",
+    "type": "choice",
+    "question": "Which banana variety dominated world trade before the Cavendish?",
+    "answer": "Gros Michel",
+    "options": [
+      "Gros Michel",
+      "Lady Finger",
+      "Plantain",
+      "Red Dacca"
+    ],
+    "fact": "The Gros Michel was the main export banana until Panama disease devastated it in the mid-20th century.",
+    "source": "Gros Michel banana"
+  }
+]

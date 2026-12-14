@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ish</title>
+<meta name="claude:search" content="Ish is a party trivia game for up to 8 friends on their own phones or laptops. One person hosts a lobby with a four-letter code, picks how long everyone gets to answer, and the group plays three rounds: guess the number, pick one, and more or less. Answers are revealed to everyone at once, then a podium and awards end the game. Like a pub quiz or Kahoot-style party quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=DM+Mono:wght@500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#EDE4FF,#160E33);--card:light-dark(#FFFFFF,#241A4F);--ink:light-dark(#1D1340,#F3EEFF);--soft:light-dark(#5C5480,#B9AEE0);--line:light-dark(#CBBDEE,#3D3566);--pink:#E0307E;--pinkink:light-dark(#C2185B,#FF8FB8);--gold:#FFC94A;--mint:#7FD9B0;--violet:#B79BFF}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:800;line-height:1.05;margin:0}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;border-radius:16px;min-height:48px;padding:10px 20px;font-weight:700;background:var(--card);box-shadow:0 0 0 2px var(--line) inset}
+button:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}
+.go{background:var(--pink);color:#fff;box-shadow:0 4px 0 #9E1550}
+.go:active{transform:translateY(2px);box-shadow:0 2px 0 #9E1550}
+input{min-height:52px;border-radius:14px;border:2px solid var(--line);background:var(--card);padding:10px 14px;font-size:18px;width:100%}
+header{display:flex;align-items:center;gap:12px;padding:12px max(16px,calc((100% - 1040px)/2));flex-wrap:wrap}
+header .sp{flex:1}
+.logo{display:inline-flex;flex-direction:column;align-items:center;text-decoration:none;color:inherit}
+.logo b{font:800 34px/0.9 Fraunces,serif}
+.logo svg{width:50px;height:9px}
+.wob path{animation:wob 1.2s ease-in-out infinite}
+@keyframes wob{50%{transform:translateY(2px) scaleY(.6)}}
+.flat path{d:path("M4 10H146")}
+.code{font:500 15px DM Mono,monospace;background:var(--card);border-radius:10px;padding:6px 10px;box-shadow:0 0 0 2px var(--line) inset}
+main{max-width:1040px;margin:0 auto;padding:8px 16px 48px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;padding:24px 0}
+.hero h1{font-size:clamp(44px,8vw,84px)}
+.hero h1 i{font-style:normal;color:var(--pinkink)}
+.tag{font:600 20px Fraunces,serif;color:var(--soft);margin:8px 0 20px}
+.card{background:var(--card);border-radius:24px;padding:22px;box-shadow:0 2px 0 var(--line)}
+.stack{display:grid;gap:12px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.row>*{flex:1 1 140px}
+label{font-weight:600;font-size:14px;color:var(--soft)}
+.or{text-align:center;color:var(--soft);font-size:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{flex:0 0 auto;min-width:64px;padding:8px 14px;min-height:44px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);box-shadow:none}
+.note{font-size:14px;color:var(--soft)}
+.err{color:var(--pinkink);font-weight:600;font-size:15px}
+.players{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.pl{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:16px;padding:10px 12px;font-weight:600;box-shadow:0 0 0 2px var(--line) inset}
+.pl.done{box-shadow:0 0 0 3px var(--mint) inset}
+.av{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:800 16px Fraunces,serif;color:#1D1340}
+.pl small{display:block;font-weight:500;color:var(--soft);font-size:13px}
+.empty{border:2px dashed var(--line);background:none;box-shadow:none;color:var(--soft);font-weight:500}
+.bigcode{font:500 clamp(40px,9vw,64px)/1 DM Mono,monospace;letter-spacing:.12em}
+.qhead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline;margin:8px 0 14px}
+.round{font:800 22px Fraunces,serif}
+.round span{color:var(--pinkink)}
+.qcount{font:500 15px DM Mono,monospace;color:var(--soft)}
+.qbox{background:var(--card);border-radius:28px;padding:clamp(20px,4vw,40px);display:grid;gap:22px}
+.cat{font-size:14px;font-weight:700;color:var(--pinkink)}
+.qtext{font:800 clamp(26px,4.4vw,42px)/1.12 Fraunces,serif}
+.ml{font:500 clamp(44px,10vw,80px)/1 DM Mono,monospace;color:var(--pinkink);text-align:center}
+.bar{height:14px;border-radius:9px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--gold);border-radius:9px;transition:width .25s linear}
+.bar.low i{background:var(--pink)}
+.timer{display:flex;align-items:center;gap:12px}
+.timer .bar{flex:1}
+.timer b{font:500 20px DM Mono,monospace;min-width:3ch;text-align:end}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.opts button{min-height:72px;font-size:18px;text-align:start;padding:14px 18px;border-radius:20px}
+.opts button[aria-pressed=true]{background:var(--ink);color:var(--bg);box-shadow:none}
+.opts.two button{text-align:center;font:800 26px Fraunces,serif}
+.guess{display:flex;gap:10px;align-items:stretch}
+.guess input{font:500 28px DM Mono,monospace;text-align:center;flex:1}
+.unit{align-self:center;font-weight:700;color:var(--soft)}
+.locked{font:800 22px Fraunces,serif;text-align:center}
+.answer{display:grid;gap:6px}
+.answer .big{font:800 clamp(34px,6vw,58px)/1 Fraunces,serif;color:var(--pinkink)}
+.fact{font-size:17px;max-width:70ch}
+.res{display:grid;gap:8px}
+.ri{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--bg);border-radius:16px;padding:8px 14px}
+.ri .v{font:500 16px DM Mono,monospace;color:var(--soft)}
+.ri .pts{font:500 18px DM Mono,monospace;font-weight:500}
+.ri.zero .pts{color:var(--soft)}
+.ri.top{box-shadow:0 0 0 3px var(--gold) inset}
+.board{display:grid;gap:6px}
+.bi{display:grid;grid-template-columns:2ch minmax(0,1fr) auto;gap:10px;align-items:center;font-weight:600}
+.bi .who{display:flex;align-items:center;gap:10px}
+.bi .av{width:28px;height:28px;font-size:14px}
+.bi .n{font:500 15px DM Mono,monospace;color:var(--soft)}
+.bi .s{font:500 16px DM Mono,monospace}
+.split{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:start}
+.podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:10px;max-width:620px;margin:10px auto 0}
+.pod{display:grid;justify-items:center;gap:8px;text-align:center;font-weight:700}
+.pod .blk{width:100%;border-radius:18px 18px 0 0;display:grid;place-items:center;font:800 40px Fraunces,serif;color:#1D1340}
+.pod .av{width:56px;height:56px;font-size:24px}
+.awards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin-top:22px}
+.aw{background:var(--card);border-radius:20px;padding:16px;display:grid;gap:4px}
+.aw h3{font-size:19px}
+.aw .who{font-weight:700;color:var(--pinkink)}
+.aw p{margin:0;font-size:14px;color:var(--soft)}
+.center{text-align:center}
+.actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end}
+.conf{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:-1}
+.conf i{position:absolute;top:-20px;width:10px;height:16px;border-radius:3px;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+@media(max-width:760px){.hero,.split{grid-template-columns:minmax(0,1fr)}.hero{padding-top:8px;gap:16px}.hero .stack.note{display:none}.tag{margin-bottom:0}}
+@media(max-width:480px){.opts{grid-template-columns:minmax(0,1fr)}.opts.two{grid-template-columns:repeat(2,minmax(0,1fr))}.pod .blk{font-size:30px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#" id="home" aria-label="Ish home"><b>ish</b><svg viewBox="0 0 150 20" aria-hidden="true" class="wob"><path d="M4 10c12-10 24-10 36 0s24 10 36 0 24-10 36 0 24 10 34 0" fill="none" stroke="#E0307E" stroke-width="6" stroke-linecap="round"/></svg></a>
+  <span class="sp"></span>
+  <span id="hcode"></span>
+  <claude-people></claude-people>
+  <claude-share></claude-share>
+</header>
+<main id="app"><p class="note">Loading Ish…</p></main>
+<div class="conf" id="conf" aria-hidden="true"></div>
+<script src="peerjs.min.js"></script>
+<script>
+{
+const $ = (s) => document.querySelector(s);
+const app = $("#app");
+const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const COLORS = ["#FF6FA8", "#FFC94A", "#7FD9B0", "#B79BFF", "#6CC4FF", "#FF9A5C", "#F5E26B", "#9EE6E0"];
+const ROUNDS = [
+  { name: "Ish", how: "Guess the number. Closest wins, bang on wins big." },
+  { name: "Pick one", how: "One right answer. Faster answers score more." },
+  { name: "More or Less", how: "Is the real number more or less than this?" },
+];
+const TIMES = [10, 15, 20, 30, 45];
+const LENGTHS = [{ label: "Short", per: 3 }, { label: "Standard", per: 5 }, { label: "Long", per: 8 }];
+const MAX_PLAYERS = 8;
+
+let Q = [];
+let roomApi = null;        // the platform's room namespace, or null
+let net = null;            // the lobby we're in: a named room, or a local stand-in for solo play
+let solo = false;
+let me = { name: "", code: "" };
+let isHost = false;
+let G = null;              // host only: the whole game
+let seen = { qid: null, at: 0 }; // when this device first saw the current question
+let myAns = null;          // { g: qid, v, t }
+let viewKey = "";
+let joining = false;
+let hostLeft = false;
+let error = "";
+let settings = { time: 20, len: 1 };
+
+try { me.name = localStorage.getItem("ish-name") || ""; } catch {}
+
+// ---------- helpers ----------
+const hashColor = (s) => { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) | 0; return COLORS[Math.abs(h) % COLORS.length]; };
+const initial = (n) => esc((String(n || "?").trim()[0] || "?").toUpperCase());
+// Everyone sees the same colours: the host hands each player one, in the order they joined.
+let colorMap = {};
+const colorOf = (peer) => colorMap[peer] || hashColor(peer);
+const avatar = (peer, name) => `<span class="av" style="background:${colorOf(peer)}">${initial(name)}</span>`;
+const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const isYear = (q) => /\bwhat year\b|\bin what year\b/i.test(q.question);
+const fmt = (n) => { if (typeof n !== "number" || !isFinite(n)) return String(n); return Math.abs(n) >= 10000 ? n.toLocaleString("en-GB") : String(Math.round(n * 100) / 100); };
+const withUnit = (v, u) => u ? (u.startsWith("°") ? `${fmt(v)}${u}` : `${fmt(v)} ${u}`) : fmt(v);
+const newCode = () => Array.from({ length: 4 }, () => "ABCDEFGHJKLMNPQRSTUVWXYZ"[Math.floor(Math.random() * 23)]).join("");
+
+function peers() { return net ? net.peers() : []; }
+function hostPeer() { return peers().find((p) => p.presence && p.presence.h && p.presence.h.code === me.code); }
+function players() {
+  return peers().filter((p) => p.kind !== "agent" && p.presence && typeof p.presence.n === "string" && p.presence.n.trim())
+    .map((p) => ({ peer: p.peer, name: p.presence.n.slice(0, 16), host: !!p.presence.h, me: p.isMe && p.sameTab, a: p.presence.a }));
+}
+function say(patch) { if (net) net.presence(patch).catch(() => {}); }
+
+// A local stand-in for the room, so the game also works on one device.
+function localRoom() {
+  let self = { peer: "you", by: null, isMe: true, sameTab: true, kind: "viewer", guest: false, presence: {}, updatedAt: Date.now() };
+  const fns = new Set();
+  return {
+    presence(patch) {
+      const p = { ...self.presence };
+      for (const k in patch) { if (patch[k] === null) delete p[k]; else p[k] = patch[k]; }
+      self = { ...self, presence: p, updatedAt: Date.now() };
+      queueMicrotask(() => fns.forEach((f) => f({ peers: [self] })));
+      return Promise.resolve();
+    },
+    peers: () => [self],
+    onPeers(f) { fns.add(f); return () => fns.delete(f); },
+    leave() { return Promise.resolve(); },
+  };
+}
+
+// On the game's own website: players connect browser to browser (WebRTC, through PeerJS).
+// The host's browser is the hub: it keeps everyone's state and sends the whole list on every change.
+const PEER_PREFIX = "ish-trivia-lobby-";
+function peerOptions() {
+  const o = { debug: 0 };
+  const test = new URLSearchParams(location.search).get("peer"); // e.g. ?peer=localhost:9000 for a local test server
+  if (test) { const [host, port] = test.split(":"); Object.assign(o, { host, port: +port || 9000, path: "/", secure: false }); }
+  return o;
+}
+function peerNet(code, hosting) {
+  return new Promise((resolve, reject) => {
+    const others = new Map();   // peer id -> presence
+    const conns = new Map();    // host only: peer id -> connection
+    const fns = new Set();
+    let mine = {}, myId = "", hostConn = null, done = false, snap = [];
+    const fire = () => {
+      snap = [{ peer: myId, by: null, isMe: true, sameTab: true, kind: "viewer", guest: false, presence: mine },
+        ...[...others].map(([peer, presence]) => ({ peer, by: null, isMe: false, sameTab: false, kind: "viewer", guest: false, presence }))];
+      fns.forEach((f) => f({ peers: snap }));
+    };
+    const all = () => [[myId, mine], ...others];
+    const broadcast = () => { const msg = { t: "all", l: all() }; for (const c of conns.values()) if (c.open) c.send(msg); };
+    const fail = (why) => { if (!done) { done = true; try { peer.destroy(); } catch {} reject(why); } };
+    const api = {
+      presence(patch) {
+        const p = { ...mine };
+        for (const k in patch) { if (patch[k] === null) delete p[k]; else p[k] = patch[k]; }
+        mine = p;
+        if (hosting) broadcast(); else if (hostConn && hostConn.open) hostConn.send({ t: "p", p: mine });
+        queueMicrotask(fire);
+        return Promise.resolve();
+      },
+      peers: () => snap,
+      onPeers(f) { fns.add(f); return () => fns.delete(f); },
+      leave() { try { peer.destroy(); } catch {} return Promise.resolve(); },
+    };
+    const peer = new Peer(hosting ? PEER_PREFIX + code.toLowerCase() : undefined, peerOptions());
+    const timer = setTimeout(() => fail(hosting ? "network" : "nogame"), 12000);
+    peer.on("error", (e) => {
+      const t = e && e.type;
+      if (!done) fail(t === "unavailable-id" ? "taken" : t === "peer-unavailable" ? "nogame" : "network");
+    });
+    peer.on("disconnected", () => { if (done && !peer.destroyed) peer.reconnect(); }); // keep the lobby findable after a blip
+    peer.on("open", (id) => {
+      myId = id;
+      if (hosting) {
+        peer.on("connection", (c) => {
+          c.on("open", () => { conns.set(c.peer, c); c.send({ t: "all", l: all() }); });
+          c.on("data", (d) => { if (d && d.t === "p" && d.p && typeof d.p === "object") { others.set(c.peer, d.p); broadcast(); fire(); } });
+          const gone = () => { conns.delete(c.peer); if (others.delete(c.peer)) { broadcast(); fire(); } };
+          c.on("close", gone); c.on("error", gone);
+        });
+        done = true; clearTimeout(timer); fire(); resolve(api);
+      } else {
+        hostConn = peer.connect(PEER_PREFIX + code.toLowerCase(), { reliable: true, serialization: "json" });
+        hostConn.on("open", () => { done = true; clearTimeout(timer); hostConn.send({ t: "p", p: mine }); fire(); resolve(api); });
+        hostConn.on("data", (d) => {
+          if (!d || d.t !== "all" || !Array.isArray(d.l)) return;
+          others.clear();
+          for (const [id, pr] of d.l) if (id !== myId && pr && typeof pr === "object") others.set(String(id), pr);
+          fire();
+        });
+        hostConn.on("close", () => { others.clear(); hostLeft = true; fire(); });
+      }
+    });
+  });
+}
+const canLive = () => !!roomApi || typeof window.Peer === "function";
+
+// ---------- joining ----------
+async function enter(code, host) {
+  error = "";
+  me.code = code;
+  isHost = host;
+  try { localStorage.setItem("ish-name", me.name); } catch {}
+  if (solo || !canLive()) {
+    net = localRoom();
+  } else if (roomApi) {
+    try { net = await roomApi.join("ish-" + code.toLowerCase()); }
+    catch (e) {
+      net = null;
+      error = e && e.code === "not_permitted"
+        ? "This page can't open live lobbies for you. Ask the host to invite you to the page from its Share menu, signed in to Claude."
+        : "Couldn't reach the lobby. Check the code and try again.";
+      me.code = ""; viewKey = ""; paint(); return;
+    }
+  } else {
+    joining = true; viewKey = ""; paint();
+    let tries = 0;
+    for (;;) {
+      try { net = await peerNet(me.code, host); break; }
+      catch (why) {
+        if (why === "taken" && host && ++tries < 5) { me.code = newCode(); continue; }
+        net = null; joining = false; me.code = "";
+        error = why === "nogame" ? "No game with that code. Check it with your host."
+          : "Couldn't connect. Check your internet connection and try again.";
+        viewKey = ""; paint(); return;
+      }
+    }
+    joining = false;
+    code = me.code;
+  }
+  net.onPeers(() => { if (isHost) hostTick(); paint(); });
+  say({ n: me.name, a: null, h: null });
+  if (host) { G = { code, ph: "lobby", game: 0, scores: {}, names: {}, time: settings.time, len: settings.len }; publish(); }
+  viewKey = ""; paint();
+  if (!host) setTimeout(() => { if (net && !hostPeer() && !solo) { error = "No game with that code yet. Check it with your host."; viewKey = ""; paint(); } }, 6000);
+}
+
+function leave() {
+  if (net) { say({ n: null, a: null, h: null }); net.leave && net.leave().catch(() => {}); }
+  net = null; G = null; isHost = false; hostLeft = false; me.code = ""; myAns = null; solo = false; viewKey = ""; paint();
+}
+
+// ---------- host: running the game ----------
+function publish() {
+  if (!G) return;
+  G.col ||= {};
+  for (const p of players()) if (!(p.peer in G.col)) G.col[p.peer] = Object.keys(G.col).length;
+  const h = { code: G.code, ph: G.ph, time: G.time, len: G.len, g: G.game, col: G.col };
+  if (G.ph !== "lobby") {
+    h.i = G.i; h.n = G.list.length; h.r = G.list[G.i].round; h.qid = G.qid; h.d = G.time;
+    h.s = G.scores; h.nm = G.names;
+    const q = G.list[G.i];
+    h.q = { k: q.k, t: q.text, c: q.cat, o: q.o || null, u: q.u || "", x: q.x ?? null };
+  }
+  if (G.ph === "rev" || G.ph === "end") h.rv = G.rv;
+  if (G.ph === "end") { h.aw = G.aw; delete h.q; delete h.rv; }
+  // Presence holds at most 4 KiB: if a long fact tips it over, send the round without the fact.
+  if (net) net.presence({ h }).catch(() => { if (h.rv) { h.rv = { ...h.rv, f: "" }; net.presence({ h }).catch(() => {}); } });
+}
+
+function buildList(per) {
+  const nums = shuffle(Q.filter((q) => q.type === "number"));
+  const picks = shuffle(Q.filter((q) => q.type !== "number"));
+  const ish = nums.slice(0, per).map((q) => ({ round: 0, k: "num", q, text: q.question, cat: q.category, u: q.unit || "" }));
+  const pick = picks.slice(0, per).map((q) => {
+    if (q.type === "truefalse") return { round: 1, k: "opt", q, text: q.question, cat: q.category, o: ["True", "False"], ci: q.answer ? 0 : 1, two: true };
+    const o = shuffle(q.options);
+    return { round: 1, k: "opt", q, text: q.question, cat: q.category, o, ci: o.indexOf(q.answer) };
+  });
+  const ml = nums.slice(per, per * 2).map((q) => {
+    const a = q.answer;
+    let x;
+    if (isYear(q)) x = a + (Math.random() < 0.5 ? -1 : 1) * (3 + Math.floor(Math.random() * 30));
+    else {
+      const f = shuffle([0.5, 0.65, 0.8, 1.25, 1.5, 2])[0];
+      const dec = (String(a).split(".")[1] || "").length;
+      x = Number((a * f).toFixed(dec));
+      if (x === a) x = a + (f > 1 ? 1 : -1) * (dec ? Math.pow(10, -dec) : 1);
+    }
+    return { round: 2, k: "ml", q, text: q.question, cat: q.category, u: q.unit || "", x, o: ["More", "Less"], ci: a > x ? 0 : 1, two: true };
+  });
+  return [...ish, ...pick, ...ml];
+}
+
+function startGame() {
+  G.game++; G.list = buildList(LENGTHS[G.len].per); G.scores = {}; G.names = {}; G.stats = {};
+  for (const p of players()) { G.scores[p.peer] = 0; G.names[p.peer] = p.name; }
+  ask(0);
+}
+
+function ask(i) {
+  G.i = i; G.ph = "q"; G.qid = `${G.game}.${i}`; G.deadline = Date.now() + G.time * 1000 + 1200; G.rv = null;
+  publish();
+}
+
+function stat(peer) { return (G.stats[peer] ||= { exact: 0, missed: 0, fast: 0, fastN: 0, worst: null, right: 0 }); }
+
+function reveal() {
+  const q = G.list[G.i];
+  const res = {};
+  const answers = [];
+  for (const p of players()) {
+    G.names[p.peer] = p.name;
+    if (!(p.peer in G.scores)) G.scores[p.peer] = 0;
+    const a = p.a && p.a.g === G.qid ? p.a : null;
+    answers.push({ p, a });
+  }
+  let best = Infinity;
+  if (q.k === "num") for (const { a } of answers) if (a && typeof a.v === "number") best = Math.min(best, Math.abs(a.v - q.q.answer));
+  const many = answers.filter((x) => x.a).length > 1;
+  for (const { p, a } of answers) {
+    const st = stat(p.peer);
+    if (!a) { res[p.peer] = ["no answer", 0, ""]; st.missed++; continue; }
+    let pts = 0, shown = "", flag = "";
+    if (q.k === "num") {
+      const ans = q.q.answer, tol = q.q.tolerance || 0, err = Math.abs(a.v - ans);
+      const scale = isYear(q.q) ? 50 : Math.max(Math.abs(ans) * 0.5, 2);
+      if (err <= tol) { pts = 1000; flag = "bang on"; st.exact++; }
+      else pts = Math.max(0, Math.round(800 * (1 - err / scale)));
+      if (many && err === best && err > tol) { pts += 200; flag = "closest"; }
+      shown = withUnit(a.v, q.u);
+      const off = isYear(q.q) ? err / 25 : Math.abs(Math.log((Math.abs(a.v) + 1) / (Math.abs(ans) + 1)));
+      if (err > tol && (!st.worst || off > st.worst.off)) st.worst = { off, said: shown, real: withUnit(ans, q.u), t: q.text };
+    } else {
+      shown = q.o[a.v] ?? "?";
+      if (a.v === q.ci) {
+        const frac = Math.min(1, Math.max(0, (a.t || 0) / (G.time * 1000)));
+        pts = 600 + Math.round(400 * (1 - frac));
+        st.right++; st.fast += a.t || 0; st.fastN++;
+      }
+    }
+    G.scores[p.peer] = (G.scores[p.peer] || 0) + pts;
+    res[p.peer] = [String(shown).slice(0, 40), pts, flag];
+  }
+  const answer = q.k === "num" ? withUnit(q.q.answer, q.u) : q.k === "ml" ? `${q.o[q.ci]}: it's ${withUnit(q.q.answer, q.u)}` : q.o[q.ci];
+  G.rv = { ans: answer, ci: q.ci ?? null, f: String(q.q.fact || "").slice(0, 400), res };
+  G.ph = "rev";
+  publish();
+}
+
+function awards() {
+  const name = (p) => G.names[p] || "Someone";
+  const list = [];
+  const entries = Object.entries(G.stats);
+  const pick = (fn, better) => { let best = null; for (const [p, s] of entries) { const v = fn(s); if (v == null) continue; if (!best || better(v, best.v)) best = { p, v }; } return best; };
+  const ex = pick((s) => s.exact || null, (a, b) => a > b);
+  if (ex) list.push(["Bang on", ex.p, `${ex.v} number${ex.v > 1 ? "s" : ""} guessed exactly`]);
+  const wo = pick((s) => s.worst ? s.worst.off : null, (a, b) => a > b);
+  if (wo) { const w = G.stats[wo.p].worst; list.push(["Most absurd answer", wo.p, `Said ${w.said} (it's ${w.real}): ${w.t}`.slice(0, 160)]); }
+  const fa = pick((s) => s.fastN ? s.fast / s.fastN : null, (a, b) => a < b);
+  if (fa) list.push(["Quickest draw", fa.p, `Right answers in ${(fa.v / 1000).toFixed(1)}s on average`]);
+  const sn = pick((s) => s.missed || null, (a, b) => a > b);
+  if (sn) list.push(["Snoozer", sn.p, `Ran out of time ${sn.v} time${sn.v > 1 ? "s" : ""}`]);
+  return list.map(([t, p, d]) => [t, p, name(p), d]);
+}
+
+function next() {
+  if (!G) return;
+  if (G.i + 1 < G.list.length) ask(G.i + 1);
+  else { G.ph = "end"; G.aw = awards(); publish(); }
+}
+
+function hostTick() {
+  if (G && players().some((p) => !(p.peer in (G.col || {})))) publish();
+  if (!G || G.ph !== "q") return;
+  const ps = players();
+  const all = ps.length > 0 && ps.every((p) => p.a && p.a.g === G.qid);
+  if (all || Date.now() > G.deadline) reveal();
+}
+
+// ---------- answering ----------
+function answer(v) {
+  const h = hostPeer() && hostPeer().presence.h;
+  if (!h || h.ph !== "q" || (myAns && myAns.g === h.qid)) return;
+  myAns = { g: h.qid, v, t: Math.max(0, Date.now() - seen.at) };
+  say({ a: myAns });
+  viewKey = ""; paint();
+  if (isHost) setTimeout(hostTick, 50);
+}
+
+// ---------- views ----------
+function homeView() {
+  return `<section class="hero">
+    <div>
+      <h1>Trivia,<br><i>more or less.</i></h1>
+      <p class="tag">Up to 8 friends, one lobby, everyone on their own screen.</p>
+      <div class="stack note">
+        <div><b>Ish:</b> guess the number. Closest wins.</div>
+        <div><b>Pick one:</b> right answer, fastest finger.</div>
+        <div><b>More or Less:</b> higher or lower than the number shown?</div>
+        <div>No answer, no points.</div>
+      </div>
+    </div>
+    <form class="card stack" id="start">
+      <div class="stack"><label for="nm">Your name</label><input id="nm" maxlength="16" autocomplete="nickname" placeholder="e.g. Sam" value="${esc(me.name)}"></div>
+      <button class="go" type="submit" id="hostBtn">Host a game</button>
+      <div class="or">or join a friend's game</div>
+      <div class="row"><input id="cd" maxlength="4" placeholder="Code" autocapitalize="characters" aria-label="Lobby code" style="font-family:'DM Mono',monospace;letter-spacing:.2em;text-transform:uppercase"><button type="button" id="joinBtn">Join</button></div>
+      ${canLive() ? "" : `<p class="note">Live lobbies can't load here. You can still play on your own: Host a game starts a solo round.</p>`}
+      ${error ? `<p class="err" role="alert">${esc(error)}</p>` : ""}
+    </form>
+  </section>`;
+}
+
+function lobbyView(h) {
+  const ps = players();
+  const slots = Array.from({ length: Math.max(0, MAX_PLAYERS - ps.length) }, () => `<div class="pl empty">Waiting for a friend…</div>`).join("");
+  const set = h || G;
+  return `<section class="split">
+    <div class="stack">
+      <h2 style="font-size:clamp(30px,5vw,44px)">Lobby</h2>
+      <p class="note">${solo ? "Solo practice on this device." : "Friends open this page, enter the code and press Join."}</p>
+      <div class="players">${ps.map((p) => `<div class="pl">${avatar(p.peer, p.name)}<span>${esc(p.name)}${p.me ? " (you)" : ""}<small>${p.host ? "Host" : "Ready"}</small></span></div>`).join("")}${solo ? "" : slots}</div>
+      ${ps.length > MAX_PLAYERS ? `<p class="err">That's more than 8 players. It will still work, but it's busy.</p>` : ""}
+    </div>
+    <div class="card stack">
+      ${solo ? "" : `<div><label>Code</label><div class="bigcode">${esc(me.code)}</div></div>`}
+      <div class="stack"><label>Time to answer</label>
+        <div class="chips" id="times">${TIMES.map((t) => `<button type="button" data-t="${t}" aria-pressed="${set && set.time === t}" ${isHost ? "" : "disabled"}>${t}s</button>`).join("")}</div></div>
+      <div class="stack"><label>Game length</label>
+        <div class="chips" id="lens">${LENGTHS.map((l, i) => `<button type="button" data-l="${i}" aria-pressed="${set && set.len === i}" ${isHost ? "" : "disabled"}>${l.label} · ${l.per * 3}</button>`).join("")}</div></div>
+      ${isHost ? `<button class="go" id="startBtn">Start the game</button>` : `<p class="note">Waiting for the host to start…</p>`}
+      <button type="button" id="leaveBtn">Leave</button>
+    </div>
+  </section>`;
+}
+
+function headerBits(h) {
+  const r = ROUNDS[h.r];
+  return `<div class="qhead"><div class="round">Round ${h.r + 1} · <span>${esc(r.name)}</span></div><div class="qcount">Question ${h.i + 1} of ${h.n}</div></div>`;
+}
+
+function questionView(h) {
+  const q = h.q;
+  const mine = myAns && myAns.g === h.qid;
+  let input = "";
+  if (mine) {
+    const v = q.k === "num" ? withUnit(myAns.v, q.u) : (q.o || [])[myAns.v];
+    input = `<p class="locked">Locked in: ${esc(v)}</p>`;
+  } else if (q.k === "num") {
+    input = `<form class="guess" id="guess"><input id="gv" inputmode="decimal" autocomplete="off" placeholder="Your guess" aria-label="Your guess">${q.u ? `<span class="unit">${esc(q.u)}</span>` : ""}<button class="go" type="submit">Lock in</button></form>`;
+  } else {
+    input = `<div class="opts ${q.o.length === 2 ? "two" : ""}">${q.o.map((o, i) => `<button type="button" data-o="${i}">${esc(o)}</button>`).join("")}</div>`;
+  }
+  return `${headerBits(h)}
+  <section class="qbox">
+    <div class="cat">${esc(q.c)} · ${esc(ROUNDS[h.r].how)}</div>
+    <div class="qtext">${esc(q.t)}</div>
+    ${q.k === "ml" ? `<div class="ml">${esc(withUnit(q.x, q.u))}?</div>` : ""}
+    <div class="timer"><div class="bar" id="bar"><i style="width:100%"></i></div><b id="secs">${h.d}</b></div>
+    ${input}
+  </section>
+  <h3 style="margin:22px 0 10px;font-size:20px">Who's in</h3>
+  <div class="players" id="who"></div>`;
+}
+
+function whoBits(h) {
+  return players().map((p) => {
+    const done = p.a && p.a.g === h.qid;
+    return `<div class="pl ${done ? "done" : ""}">${avatar(p.peer, p.name)}<span>${esc(p.name)}${p.me ? " (you)" : ""}<small>${done ? "Locked in" : "Thinking…"}</small></span></div>`;
+  }).join("");
+}
+
+function boardBits(h) {
+  const nm = h.nm || {};
+  const rows = Object.entries(h.s || {}).sort((a, b) => b[1] - a[1]);
+  return `<div class="board">${rows.map(([p, s], i) => `<div class="bi"><span class="n">${i + 1}</span><span class="who">${avatar(p, nm[p])}<span>${esc(nm[p] || "Someone")}</span></span><span class="s">${s}</span></div>`).join("")}</div>`;
+}
+
+function revealView(h) {
+  const nm = h.nm || {};
+  const rv = h.rv || { res: {} };
+  const rows = Object.entries(rv.res).sort((a, b) => b[1][1] - a[1][1]);
+  const top = rows.length ? rows[0][1][1] : 0;
+  return `${headerBits(h)}
+  <section class="split">
+    <div class="qbox">
+      <div class="cat">${esc(h.q.c)}</div>
+      <div style="font:700 19px/1.3 Fraunces,serif">${esc(h.q.t)}${h.q.k === "ml" ? ` More or less than ${esc(withUnit(h.q.x, h.q.u))}?` : ""}</div>
+      <div class="answer"><label>The answer</label><div class="big">${esc(rv.ans)}</div></div>
+      ${rv.f ? `<p class="fact">${esc(rv.f)}</p>` : ""}
+      <div class="res">${rows.map(([p, [v, pts, flag]]) => `<div class="ri ${pts ? "" : "zero"} ${pts && pts === top ? "top" : ""}">${avatar(p, nm[p])}<span><b>${esc(nm[p] || "Someone")}</b> <span class="v">${esc(v)}${flag ? ` · ${esc(flag)}` : ""}</span></span><span class="pts">+${pts}</span></div>`).join("")}</div>
+    </div>
+    <div class="card stack">
+      <h3 style="font-size:22px">Scores</h3>
+      ${boardBits(h)}
+      ${isHost ? `<button class="go" id="nextBtn">${h.i + 1 < h.n ? (G && G.list[h.i + 1].round !== h.r ? `Next: round ${h.r + 2}` : "Next question") : "See who won"}</button>` : `<p class="note">The host moves on when everyone's ready.</p>`}
+    </div>
+  </section>`;
+}
+
+function endView(h) {
+  const nm = h.nm || {};
+  const rows = Object.entries(h.s || {}).sort((a, b) => b[1] - a[1]);
+  const place = [rows[1], rows[0], rows[2]];
+  const hts = [120, 170, 90], cols = ["#CBBDEE", "#FFC94A", "#FF9A5C"], lbl = ["2nd", "1st", "3rd"];
+  return `<section class="center stack">
+    <h1 style="font-size:clamp(38px,7vw,64px)">${rows.length ? `${esc(nm[rows[0][0]] || "Someone")} wins!` : "Game over"}</h1>
+    <p class="tag" style="margin:0">Trivia, more or less.</p>
+    <div class="podium">${place.map((r, i) => r ? `<div class="pod">${avatar(r[0], nm[r[0]])}<span>${esc(nm[r[0]] || "Someone")}<br><span class="qcount">${r[1]} pts</span></span><div class="blk" style="height:${hts[i]}px;background:${cols[i]}">${lbl[i]}</div></div>` : "<div></div>").join("")}</div>
+  </section>
+  <div class="awards">${(h.aw || []).map(([t, p, n, d]) => `<div class="aw"><h3>${esc(t)}</h3><div class="who">${esc(n)}</div><p>${esc(d)}</p></div>`).join("")}</div>
+  ${rows.length > 3 ? `<div class="card" style="margin-top:22px"><h3 style="font-size:20px;margin-bottom:10px">Everyone</h3>${boardBits(h)}</div>` : ""}
+  <div class="actions" style="margin-top:22px">${isHost ? `<button class="go" id="againBtn">Play again</button>` : ""}<button id="leaveBtn">Leave</button></div>`;
+}
+
+function confetti(on) {
+  const c = $("#conf");
+  if (!on) { c.innerHTML = ""; return; }
+  if (c.childElementCount) return;
+  c.innerHTML = Array.from({ length: 40 }, (_, i) => {
+    const x = i % 2 ? 1 + Math.random() * 8 : 91 + Math.random() * 8;
+    return `<i style="left:${x}%;background:${COLORS[i % COLORS.length]};animation-duration:${3 + Math.random() * 4}s;animation-delay:${-Math.random() * 6}s"></i>`;
+  }).join("");
+}
+
+// ---------- painting ----------
+function paint() {
+  const hp = net ? hostPeer() : null;
+  colorMap = {};
+  if (hp && hp.presence.h.col) for (const [peer, i] of Object.entries(hp.presence.h.col)) colorMap[peer] = COLORS[i % COLORS.length];
+  const h = hp ? hp.presence.h : null;
+  let key, html;
+  if (joining) { key = "joining"; html = () => `<div class="card stack" style="max-width:520px"><h2>${isHost ? "Opening your lobby…" : `Joining ${esc(me.code)}…`}</h2><p class="note">Connecting to the other players.</p></div>`; }
+  else if (!net) { key = "home:" + error + canLive(); html = () => homeView(); }
+  else if (!h) {
+    if (isHost) { key = "wait"; html = () => `<p class="note">Opening the lobby…</p>`; }
+    else if (hostLeft) { key = "left"; html = () => `<div class="card stack" style="max-width:520px"><h2>The host left the game</h2><p class="note">Ask them to start a new lobby, then join with the new code.</p><button id="leaveBtn">Back</button></div>`; }
+    else { key = "find:" + error; html = () => `<div class="card stack" style="max-width:520px"><h2>Looking for game ${esc(me.code)}…</h2>${error ? `<p class="err">${esc(error)}</p>` : `<p class="note">Hang on a second.</p>`}<button id="leaveBtn">Back</button></div>`; }
+  } else if (h.ph === "lobby") { key = "lobby:" + h.time + ":" + h.len + ":" + players().map((p) => p.peer + p.name + p.host).join(","); html = () => lobbyView(h); }
+  else if (h.ph === "q") {
+    if (seen.qid !== h.qid) { seen = { qid: h.qid, at: Date.now() }; }
+    key = "q:" + h.qid + ":" + !!(myAns && myAns.g === h.qid); html = () => questionView(h);
+  } else if (h.ph === "rev") { key = "rev:" + h.qid + JSON.stringify(h.nm); html = () => revealView(h); }
+  else { key = "end:" + h.g; html = () => endView(h); }
+
+  $("#hcode").innerHTML = net && !solo && me.code ? `<span class="code">Code ${esc(me.code)}</span>` : "";
+  const wob = document.querySelector(".logo svg");
+  wob.setAttribute("class", h && h.ph === "rev" ? "flat" : "wob");
+  confetti(h && h.ph === "end");
+
+  if (key !== viewKey) {
+    viewKey = key;
+    app.innerHTML = html();
+    bind();
+    const gv = $("#gv"); if (gv) gv.focus({ preventScroll: true });
+  }
+  if (h && h.ph === "q") live(h);
+}
+
+function live(h) {
+  const left = Math.max(0, h.d * 1000 - (Date.now() - seen.at));
+  const bar = $("#bar"), secs = $("#secs"), who = $("#who");
+  if (bar) { bar.firstElementChild.style.width = (100 * left / (h.d * 1000)) + "%"; bar.classList.toggle("low", left < 5000); }
+  if (secs) secs.textContent = Math.ceil(left / 1000);
+  if (who) { const html = whoBits(h); if (who.dataset.h !== html) { who.innerHTML = html; who.dataset.h = html; } }
+  if (left <= 0 && !(myAns && myAns.g === h.qid)) {
+    document.querySelectorAll("#guess input, #guess button, .opts button").forEach((b) => (b.disabled = true));
+  }
+}
+
+function bind() {
+  const on = (id, ev, fn) => { const el = $(id); if (el) el.addEventListener(ev, fn); };
+  on("#start", "submit", (e) => {
+    e.preventDefault();
+    me.name = $("#nm").value.trim().slice(0, 16);
+    if (!me.name) { error = "Pop your name in first."; viewKey = ""; paint(); return; }
+    if (!canLive()) solo = true;
+    enter(newCode(), true);
+  });
+  on("#joinBtn", "click", () => {
+    me.name = $("#nm").value.trim().slice(0, 16);
+    const code = $("#cd").value.trim().toUpperCase().replace(/[^A-Z]/g, "");
+    if (!me.name) { error = "Pop your name in first."; viewKey = ""; paint(); return; }
+    if (code.length !== 4) { error = "Codes are 4 letters."; viewKey = ""; paint(); return; }
+    if (!canLive()) { error = "Live lobbies can't load here. Try reloading the page."; viewKey = ""; paint(); return; }
+    enter(code, false);
+  });
+  on("#leaveBtn", "click", leave);
+  on("#times", "click", (e) => { const b = e.target.closest("button"); if (b && G) { G.time = settings.time = +b.dataset.t; publish(); } });
+  on("#lens", "click", (e) => { const b = e.target.closest("button"); if (b && G) { G.len = settings.len = +b.dataset.l; publish(); } });
+  on("#startBtn", "click", () => { if (G && Q.length) startGame(); });
+  on("#nextBtn", "click", next);
+  on("#againBtn", "click", () => { if (G) { G.ph = "lobby"; G.scores = {}; publish(); } });
+  on("#guess", "submit", (e) => {
+    e.preventDefault();
+    const v = parseFloat($("#gv").value.replace(/,/g, "").replace(/\s/g, ""));
+    if (!isFinite(v)) { $("#gv").setAttribute("aria-invalid", "true"); $("#gv").focus(); return; }
+    answer(v);
+  });
+  document.querySelectorAll(".opts button").forEach((b) => b.addEventListener("click", () => answer(+b.dataset.o)));
+}
+
+$("#home").addEventListener("click", (e) => { e.preventDefault(); if (!net || confirmLeave()) leave(); });
+function confirmLeave() { return !G || G.ph === "lobby" || G.ph === "end"; }
+
+setInterval(() => {
+  if (isHost) hostTick();
+  const hp = net && hostPeer();
+  if (hp && hp.presence.h.ph === "q") live(hp.presence.h);
+}, 250);
+
+// ---------- start ----------
+fetch("questions.json").then((r) => r.json()).then((d) => { Q = d; }).catch(() => { error = "Couldn't load the questions. Reload the page."; viewKey = ""; paint(); });
+paint();
+(async () => {
+  try { if (window.claude && claude.use) roomApi = await claude.use("room"); } catch { roomApi = null; }
+  viewKey = ""; paint();
+})();
+}
+</script>
+</body>
+</html>
