@@ -44,6 +44,7 @@ label{font-weight:600;font-size:14px;color:var(--soft)}
 .chips button{flex:0 0 auto;min-width:64px;padding:8px 14px;min-height:44px}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);box-shadow:none}
 .note{font-size:14px;color:var(--soft)}
+@media(hover:none){.keys{display:none}}
 .err{color:var(--pinkink);font-weight:600;font-size:15px}
 .players{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .pl{display:flex;align-items:center;gap:10px;background:var(--card);border-radius:16px;padding:10px 12px;font-weight:600;box-shadow:0 0 0 2px var(--line) inset}
@@ -380,9 +381,12 @@ function reveal() {
     if (q.k === "num") {
       const ans = q.q.answer, tol = q.q.tolerance || 0, err = Math.abs(a.v - ans);
       const scale = isYear(q.q) ? 50 : Math.max(Math.abs(ans) * 0.5, 2);
+      // Speed counts a little: the same guess loses up to 10% of its points the longer it took.
+      const slow = Math.min(1, Math.max(0, (a.t || 0) / (G.time * 1000)));
       if (err <= tol) { pts = 1000; flag = "bang on"; st.exact++; }
       else pts = Math.max(0, Math.round(800 * (1 - err / scale)));
       if (many && err === best && err > tol) { pts += 200; flag = "closest"; }
+      pts = Math.round(pts * (1 - 0.1 * slow));
       shown = withUnit(a.v, q.u);
       const off = isYear(q.q) ? err / 25 : Math.abs(Math.log((Math.abs(a.v) + 1) / (Math.abs(ans) + 1)));
       if (err > tol && (!st.worst || off > st.worst.off)) st.worst = { off, said: shown, real: withUnit(ans, q.u), t: q.text };
@@ -505,7 +509,7 @@ function questionView(h) {
   } else if (q.k === "num") {
     input = `<form class="guess" id="guess"><input id="gv" inputmode="decimal" autocomplete="off" placeholder="Your guess" aria-label="Your guess">${q.u ? `<span class="unit">${esc(q.u)}</span>` : ""}<button class="go" type="submit">Lock in</button></form>`;
   } else {
-    input = `<div class="opts ${q.o.length === 2 ? "two" : ""}">${q.o.map((o, i) => `<button type="button" data-o="${i}">${esc(o)}</button>`).join("")}</div>`;
+    input = `<div class="opts ${q.o.length === 2 ? "two" : ""}">${q.o.map((o, i) => `<button type="button" data-o="${i}">${esc(o)}</button>`).join("")}</div><p class="note keys">Tip: press ${q.o.length === 2 ? "1 or 2" : "1–4"} on your keyboard.</p>`;
   }
   return `${headerBits(h)}
   <section class="qbox">
@@ -633,6 +637,12 @@ function bind() {
     if (!canLive()) solo = true;
     enter(newCode(), true);
   });
+  const enterKey = (e) => {
+    if (e.key !== "Enter") return;
+    if ($("#cd").value.trim()) { e.preventDefault(); $("#joinBtn").click(); }
+  };
+  on("#cd", "keydown", enterKey);
+  on("#nm", "keydown", enterKey);
   on("#joinBtn", "click", () => {
     me.name = $("#nm").value.trim().slice(0, 16);
     const code = $("#cd").value.trim().toUpperCase().replace(/[^A-Z]/g, "");
@@ -649,12 +659,22 @@ function bind() {
   on("#againBtn", "click", () => { if (G) { G.ph = "lobby"; G.scores = {}; publish(); } });
   on("#guess", "submit", (e) => {
     e.preventDefault();
-    const v = parseFloat($("#gv").value.replace(/,/g, "").replace(/\s/g, ""));
+    let raw = $("#gv").value.trim().replace(/\s/g, "");
+    raw = /^-?\d+,\d{1,2}$/.test(raw) ? raw.replace(",", ".") : raw.replace(/,/g, ""); // 1,5 means 1.5; 8,849 means 8849
+    const v = parseFloat(raw);
     if (!isFinite(v)) { $("#gv").setAttribute("aria-invalid", "true"); $("#gv").focus(); return; }
     answer(v);
   });
   document.querySelectorAll(".opts button").forEach((b) => b.addEventListener("click", () => answer(+b.dataset.o)));
 }
+
+// Keys 1–4 pick an option on the question screen (Enter already locks in a typed guess).
+document.addEventListener("keydown", (e) => {
+  if (e.target.closest && e.target.closest("input")) return;
+  const n = parseInt(e.key, 10);
+  const b = document.querySelectorAll(".opts button")[n - 1];
+  if (b && !b.disabled) { e.preventDefault(); b.click(); }
+});
 
 $("#home").addEventListener("click", (e) => { e.preventDefault(); if (!net || confirmLeave()) leave(); });
 function confirmLeave() { return !G || G.ph === "lobby" || G.ph === "end"; }
